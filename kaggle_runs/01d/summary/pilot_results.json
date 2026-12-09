@@ -1,0 +1,66 @@
+{
+  "question_a_pick_photo": {
+    "chance": 0.25,
+    "text_only": 0.25,
+    "n_val_episodes": 2933,
+    "mnv3": 0.7549,
+    "siglip_pooled": 0.8275,
+    "mnv3_shuffled_control": 0.2434,
+    "gate_mnv3_ge_chance_plus_15": true
+  },
+  "question_b_audio_preview": {
+    "labels": [
+      "airplane",
+      "bell",
+      "bird",
+      "car",
+      "dog",
+      "door",
+      "motorcycle",
+      "sink",
+      "train",
+      "water"
+    ],
+    "n_train_clips": 1174,
+    "n_val_clips": 319,
+    "effat": {
+      "macro_auc": 0.9287,
+      "pick_1_of_8": 0.75,
+      "n_categories_scored": 10
+    },
+    "logmel": {
+      "macro_auc": 0.7219,
+      "pick_1_of_8": 0.3269,
+      "n_categories_scored": 10
+    },
+    "whisper_pooled (upper ref.)": {
+      "macro_auc": 0.8576,
+      "pick_1_of_8": 0.6346,
+      "n_categories_scored": 10
+    },
+    "choice": "effat"
+  },
+  "costs": {
+    "siglip_image": {
+      "gflops": 35.417,
+      "ms_batch1": 7.1
+    },
+    "mnv3_image_preview": {
+      "gflops": 0.111,
+      "ms_batch1": 6.23
+    },
+    "whisper_30s_segment": {
+      "gflops": 87.368,
+      "ms_batch1": 10.95
+    },
+    "effat_30s_preview": {
+      "gflops": 1.084,
+      "ms_batch1": 8.84
+    },
+    "preview_share": {
+      "image": 0.0031,
+      "audio": 0.0124
+    },
+    "device": "Tesla T4"
+  }
+}

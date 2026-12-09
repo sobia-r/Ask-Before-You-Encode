@@ -1,0 +1,5 @@
+
+=== test_mixed
+ours         n= 1002 acc  67.4 [64.6,70.3]  runs  1.07  tok  138.6  need 90.9  oom 0  err 0  flip 7.4  2.32 s/q
+push         n= 1002 acc  60.8 [57.7,63.9]  runs  7.20  tok  153.6  need 100.0  oom 73  err 0  flip 5.3  5.87 s/q
+   ours vs push       diff +6.6 [+3.8,+9.5]  discordant 143/77  p_holm 1e-05

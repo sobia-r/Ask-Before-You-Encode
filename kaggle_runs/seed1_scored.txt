@@ -1,0 +1,9 @@
+
+=== test_ambiguous
+ours         n= 1002 acc  51.9 [48.9,55.0]  runs  1.00  tok  255.0  need 68.5  oom 0  err 0  flip None  1.99 s/q
+
+=== test_mixed
+ours         n= 4005 acc  67.5 [66.1,69.0]  runs  1.06  tok  160.0  need 92.3  oom 0  err 0  flip None  2.06 s/q
+
+=== test_multihop
+ours         n= 1001 acc  52.3 [49.4,55.4]  runs  2.00  tok  185.3  need 61.9  oom 0  err 0  flip None  4.96 s/q

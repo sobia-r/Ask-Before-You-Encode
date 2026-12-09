@@ -1,0 +1,9 @@
+{
+  "questions": 2,
+  "cheapest_right": {
+    "k16": 1,
+    "blind": 1
+  },
+  "minutes": 12.8,
+  "peak_gpu_gb": null
+}

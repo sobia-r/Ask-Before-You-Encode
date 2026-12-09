@@ -1,0 +1,222 @@
+{
+  "config": {
+    "bench_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01a-build-questions/benchmark",
+    "feat_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01c-cache-features/features",
+    "out_dir": "/kaggle/working/push",
+    "seed": 0,
+    "audio_preview": "effat",
+    "epochs": 2,
+    "batch_sessions": 4,
+    "grad_accum": 4,
+    "lr_lora": 0.0002,
+    "lr_new": 0.0005,
+    "warmup_steps": 100,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "max_tokens": 1024,
+    "save_every": 300,
+    "limit_sessions": 0,
+    "val_limit": 0,
+    "max_minutes": 420,
+    "device": "cuda"
+  },
+  "trainable_params_M": 48.43,
+  "steps": 624,
+  "train_minutes": 114.5,
+  "log": [
+    {
+      "step": 25,
+      "epoch": 0,
+      "loss": 1.2055,
+      "minutes": 4.2
+    },
+    {
+      "step": 50,
+      "epoch": 0,
+      "loss": 1.3556,
+      "minutes": 8.2
+    },
+    {
+      "step": 75,
+      "epoch": 0,
+      "loss": 0.873,
+      "minutes": 12.3
+    },
+    {
+      "step": 100,
+      "epoch": 0,
+      "loss": 1.7272,
+      "minutes": 16.3
+    },
+    {
+      "step": 125,
+      "epoch": 0,
+      "loss": 0.7471,
+      "minutes": 20.2
+    },
+    {
+      "step": 150,
+      "epoch": 0,
+      "loss": 0.6971,
+      "minutes": 24.2
+    },
+    {
+      "step": 175,
+      "epoch": 0,
+      "loss": 0.7092,
+      "minutes": 28.3
+    },
+    {
+      "step": 200,
+      "epoch": 0,
+      "loss": 0.6779,
+      "minutes": 32.2
+    },
+    {
+      "step": 225,
+      "epoch": 0,
+      "loss": 0.6699,
+      "minutes": 36.0
+    },
+    {
+      "step": 250,
+      "epoch": 0,
+      "loss": 0.6573,
+      "minutes": 39.8
+    },
+    {
+      "step": 275,
+      "epoch": 0,
+      "loss": 0.6038,
+      "minutes": 43.7
+    },
+    {
+      "step": 300,
+      "epoch": 0,
+      "loss": 0.6308,
+      "minutes": 47.5
+    },
+    {
+      "step": 325,
+      "epoch": 1,
+      "loss": 0.5007,
+      "minutes": 51.4
+    },
+    {
+      "step": 350,
+      "epoch": 1,
+      "loss": 0.5514,
+      "minutes": 55.3
+    },
+    {
+      "step": 375,
+      "epoch": 1,
+      "loss": 0.5528,
+      "minutes": 59.3
+    },
+    {
+      "step": 400,
+      "epoch": 1,
+      "loss": 0.5358,
+      "minutes": 63.0
+    },
+    {
+      "step": 425,
+      "epoch": 1,
+      "loss": 0.5325,
+      "minutes": 66.8
+    },
+    {
+      "step": 450,
+      "epoch": 1,
+      "loss": 0.5237,
+      "minutes": 70.4
+    },
+    {
+      "step": 475,
+      "epoch": 1,
+      "loss": 0.503,
+      "minutes": 74.2
+    },
+    {
+      "step": 500,
+      "epoch": 1,
+      "loss": 0.4957,
+      "minutes": 78.0
+    },
+    {
+      "step": 525,
+      "epoch": 1,
+      "loss": 0.5159,
+      "minutes": 81.8
+    },
+    {
+      "step": 550,
+      "epoch": 1,
+      "loss": 0.5053,
+      "minutes": 85.5
+    },
+    {
+      "step": 575,
+      "epoch": 1,
+      "loss": 0.4988,
+      "minutes": 89.3
+    },
+    {
+      "step": 600,
+      "epoch": 1,
+      "loss": 0.4779,
+      "minutes": 93.1
+    }
+  ],
+  "val": {
+    "push_64": {
+      "acc": 0.5534,
+      "n": 1001,
+      "by_type": {
+        "audio_segment": 0.6078,
+        "global_count": 0.6739,
+        "image_ambiguous": 0.395,
+        "image_named": 0.4609,
+        "multihop": 0.3833,
+        "text_only": 0.8797
+      }
+    },
+    "push_16": {
+      "acc": 0.5574,
+      "n": 1001,
+      "by_type": {
+        "audio_segment": 0.6078,
+        "global_count": 0.6739,
+        "image_ambiguous": 0.4,
+        "image_named": 0.4727,
+        "multihop": 0.3833,
+        "text_only": 0.8797
+      }
+    },
+    "previews_only": {
+      "acc": 0.5544,
+      "n": 1001,
+      "by_type": {
+        "audio_segment": 0.6176,
+        "global_count": 0.6739,
+        "image_ambiguous": 0.38,
+        "image_named": 0.4688,
+        "multihop": 0.3667,
+        "text_only": 0.8797
+      }
+    },
+    "construction_64": {
+      "acc": 0.5564,
+      "n": 1001,
+      "by_type": {
+        "audio_segment": 0.6078,
+        "global_count": 0.6739,
+        "image_ambiguous": 0.39,
+        "image_named": 0.4805,
+        "multihop": 0.3667,
+        "text_only": 0.8797
+      }
+    }
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "config": {
+    "out_dir": "/kaggle/working/benchmark",
+    "raw_dir": "/tmp/abyl_raw",
+    "seed": 0,
+    "smoke": false,
+    "n_train_sessions": 5000,
+    "max_train_images": 12000,
+    "val_questions": 1000,
+    "mixed_questions": 4000,
+    "ambiguous_questions": 1000,
+    "multihop_questions": 1000,
+    "matched_questions": 1000,
+    "breakeven_questions_per_level": 400,
+    "breakeven_levels": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "val_image_frac": 0.2,
+    "turns_min": 4,
+    "turns_max": 6,
+    "seg_seconds": 30,
+    "configs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        8
+      ]
+    ],
+    "audit_rows": 100
+  },
+  "splits": {
+    "train": {
+      "sessions": 5000,
+      "turns": 24894,
+      "focus_turns": 24894,
+      "by_type": {
+        "audio_segment": 7581,
+        "image_ambiguous": 4870,
+        "image_named": 6491,
+        "text_only": 3059,
+        "multihop": 1663,
+        "global_count": 1230
+      },
+      "by_slots": {
+        "3": 1671,
+        "12": 1612,
+        "6": 1717
+      },
+      "multihop_variants": {
+        "which": 1108,
+        "color": 555
+      },
+      "top_answers": [
+        [
+          "yes",
+          4559
+        ],
+        [
+          "no",
+          3739
+        ],
+        [
+          "A",
+          1356
+        ],
+        [
+          "B",
+          1351
+        ],
+        [
+          "1",
+          1313
+        ],
+        [
+          "left",
+          831
+        ],
+        [
+          "right",
+          801
+        ],
+        [
+          "2",
+          516
+        ]
+      ],
+      "unique_images": 7025,
+      "unique_clips": 1174
+    },
+    "val": {
+      "sessions": 200,
+      "turns": 1001,
+      "focus_turns": 1001,
+      "by_type": {
+        "audio_segment": 306,
+        "image_named": 256,
+        "image_ambiguous": 200,
+        "multihop": 60,
+        "text_only": 133,
+        "global_count": 46
+      },
+      "by_slots": {
+        "3": 62,
+        "12": 78,
+        "6": 60
+      },
+      "multihop_variants": {
+        "which": 35,
+        "color": 25
+      },
+      "top_answers": [
+        [
+          "yes",
+          196
+        ],
+        [
+          "no",
+          124
+        ],
+        [
+          "B",
+          60
+        ],
+        [
+          "A",
+          47
+        ],
+        [
+          "1",
+          45
+        ],
+        [
+          "right",
+          32
+        ],
+        [
+          "left",
+          31
+        ],
+        [
+          "white",
+          22
+        ]
+      ],
+      "unique_images": 433,
+      "unique_clips": 319
+    },
+    "test_mixed": {
+      "sessions": 807,
+      "turns": 4005,
+      "focus_turns": 4005,
+      "by_type": {
+        "image_named": 1000,
+        "audio_segment": 1223,
+        "multihop": 283,
+        "text_only": 509,
+        "global_count": 225,
+        "image_ambiguous": 765
+      },
+      "by_slots": {
+        "12": 288,
+        "6": 248,
+        "3": 271
+      },
+      "multihop_variants": {
+        "which": 187,
+        "color": 96
+      },
+      "top_answers": [
+        [
+          "yes",
+          735
+        ],
+        [
+          "no",
+          617
+        ],
+        [
+          "B",
+          226
+        ],
+        [
+          "A",
+          216
+        ],
+        [
+          "1",
+          203
+        ],
+        [
+          "left",
+          132
+        ],
+        [
+          "right",
+          128
+        ],
+        [
+          "2",
+          91
+        ]
+      ],
+      "unique_images": 1689,
+      "unique_clips": 472
+    },
+    "test_ambiguous": {
+      "sessions": 211,
+      "turns": 1039,
+      "focus_turns": 1002,
+      "by_type": {
+        "image_ambiguous": 1002
+      },
+      "by_slots": {
+        "12": 111,
+        "6": 100
+      },
+      "multihop_variants": {},
+      "top_answers": [
+        [
+          "right",
+          100
+        ],
+        [
+          "left",
+          96
+        ],
+        [
+          "black",
+          42
+        ],
+        [
+          "white",
+          27
+        ],
+        [
+          "top",
+          25
+        ],
+        [
+          "brown",
+          22
+        ],
+        [
+          "bottom",
+          20
+        ],
+        [
+          "man",
+          19
+        ]
+      ],
+      "unique_images": 614,
+      "unique_clips": 446
+    },
+    "test_multihop": {
+      "sessions": 672,
+      "turns": 2705,
+      "focus_turns": 1001,
+      "by_type": {
+        "multihop": 1001
+      },
+      "by_slots": {
+        "12": 329,
+        "6": 343
+      },
+      "multihop_variants": {
+        "color": 362,
+        "which": 639
+      },
+      "top_answers": [
+        [
+          "1",
+          234
+        ],
+        [
+          "2",
+          202
+        ],
+        [
+          "white",
+          116
+        ],
+        [
+          "4",
+          103
+        ],
+        [
+          "3",
+          100
+        ],
+        [
+          "black",
+          76
+        ],
+        [
+          "blue",
+          40
+        ],
+        [
+          "brown",
+          32
+        ]
+      ],
+      "unique_images": 1665,
+      "unique_clips": 472
+    },
+    "test_matched": {
+      "sessions": 200,
+      "turns": 1002,
+      "focus_turns": 1002,
+      "by_type": {
+        "image_named": 493,
+        "audio_segment": 509
+      },
+      "by_slots": {
+        "3": 67,
+        "6": 49,
+        "12": 84
+      },
+      "multihop_variants": {},
+      "top_answers": [
+        [
+          "yes",
+          309
+        ],
+        [
+          "no",
+          257
+        ],
+        [
+          "right",
+          25
+        ],
+        [
+          "left",
+          23
+        ],
+        [
+          "black",
+          10
+        ],
+        [
+          "brown",
+          8
+        ],
+        [
+          "water",
+          7
+        ],
+        [
+          "one",
+          7
+        ]
+      ],
+      "unique_images": 484,
+      "unique_clips": 386
+    },
+    "test_breakeven_p000": {
+      "sessions": 81,
+      "turns": 403,
+      "focus_turns": 403,
+      "by_type": {
+        "image_named": 206,
+        "audio_segment": 197
+      },
+      "by_slots": {
+        "12": 81
+      },
+      "multihop_variants": {},
+      "top_answers": [
+        [
+          "yes",
+          121
+        ],
+        [
+          "no",
+          110
+        ],
+        [
+          "left",
+          16
+        ],
+        [
+          "right",
+          10
+        ],
+        [
+          "white",
+          5
+        ],
+        [
+          "black",
+          4
+        ],
+        [
+          "one",
+          3
+        ],
+        [
+          "gray",
+          3
+        ]
+      ],
+      "unique_images": 320,
+      "unique_clips": 352
+    },
+    "test_breakeven_p025": {
+      "sessions": 80,
+      "turns": 404,
+      "focus_turns": 404,
+      "by_type": {
+        "audio_segment": 142,
+        "image_named": 143,
+        "global_count": 119
+      },
+      "by_slots": {
+        "12": 80
+      },
+      "multihop_variants": {},
+      "top_answers": [
+        [
+          "yes",
+          88
+        ],
+        [
+          "1",
+          87
+        ],
+        [
+          "no",
+          76
+        ],
+        [
+          "2",
+          15
+        ],
+        [
+          "0",
+          15
+        ],
+        [
+          "left",
+          8
+        ],
+        [
+          "white",
+          7
+        ],
+        [
+          "black",
+          4
+        ]
+      ],
+      "unique_images": 316,
+      "unique_clips": 357
+    },
+    "test_breakeven_p050": {
+      "sessions": 80,
+      "turns": 403,
+      "focus_turns": 403,
+      "by_type": {
+        "image_named": 96,
+        "global_count": 205,
+        "audio_segment": 102
+      },
+      "by_slots": {
+        "12": 80
+      },
+      "multihop_variants": {},
+      "top_answers": [
+        [
+          "1",
+          152
+        ],
+        [
+          "yes",
+          63
+        ],
+        [
+          "no",
+          50
+        ],
+        [
+          "0",
+          34
+        ],
+        [
+          "2",
+          17
+        ],
+        [
+          "left",
+          6
+        ],
+        [
+          "right",
+          6
+        ],
+        [
+          "train",
+          3
+        ]
+      ],
+      "unique_images": 312,
+      "unique_clips": 356
+    },
+    "test_breakeven_p075": {
+      "sessions": 82,
+      "turns": 405,
+      "focus_turns": 405,
+      "by_type": {
+        "global_count": 287,
+        "audio_segment": 59,
+        "image_named": 59
+      },
+      "by_slots": {
+        "12": 82
+      },
+      "multihop_variants": {},
+      "top_answers": [
+        [
+          "1",
+          196
+        ],
+        [
+          "0",
+          52
+        ],
+        [
+          "yes",
+          42
+        ],
+        [
+          "2",
+          34
+        ],
+        [
+          "no",
+          34
+        ],
+        [
+          "3",
+          5
+        ],
+        [
+          "left",
+          2
+        ],
+        [
+          "gray",
+          2
+        ]
+      ],
+      "unique_images": 322,
+      "unique_clips": 353
+    },
+    "test_breakeven_p100": {
+      "sessions": 81,
+      "turns": 402,
+      "focus_turns": 402,
+      "by_type": {
+        "global_count": 402
+      },
+      "by_slots": {
+        "12": 81
+      },
+      "multihop_variants": {},
+      "top_answers": [
+        [
+          "1",
+          274
+        ],
+        [
+          "0",
+          68
+        ],
+        [
+          "2",
+          49
+        ],
+        [
+          "3",
+          10
+        ],
+        [
+          "4",
+          1
+        ]
+      ],
+      "unique_images": 315,
+      "unique_clips": 348
+    }
+  },
+  "keyword_check": {
+    "keyword_slot_acc": 0.3463,
+    "chance": 0.365,
+    "n_test": 1002
+  },
+  "gate1": {
+    "train_sessions_ge_5000": true,
+    "no_image_overlap_train_test": true,
+    "no_image_overlap_val_test": true,
+    "no_clip_overlap_train_test": true,
+    "keyword_near_chance": true,
+    "audit_agreement_ge_90": "pending: fill the audit_*.csv files by hand",
+    "preview_pilot": "pending: notebook 01c"
+  },
+  "media": {
+    "images": 11795,
+    "clips": 1966
+  }
+}

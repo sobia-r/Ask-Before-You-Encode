@@ -1,0 +1,70 @@
+{
+  "config": {
+    "bench_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01a-build-questions/benchmark",
+    "feat_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01c-cache-features/features",
+    "oracle_path": "/kaggle/input/notebooks/<kaggle-user>/abyl-02b-omni-oracle-gpu/oracle/oracle_rows.jsonl",
+    "out_dir": "/kaggle/working/pull",
+    "device": "cuda",
+    "limit_train": 48,
+    "val_limit": 12,
+    "lr": 0.0001,
+    "grad_accum": 4,
+    "warmup": 2,
+    "lora_r": 16,
+    "conf_blind": 0.7,
+    "max_minutes": 300,
+    "seed": 0,
+    "work_dir": "/tmp/abyl_work",
+    "label_rule": "stable",
+    "two_step": true,
+    "max_requests": 2,
+    "mode": "push",
+    "push_side": 224
+  },
+  "training_labels": {
+    "answer directly": 10,
+    "photo @16": 8,
+    "audio": 11,
+    "photo @256": 3,
+    "photo @64": 1
+  },
+  "train_minutes": 3.9,
+  "rows_trained": 11,
+  "rows_oom": 22,
+  "log": [
+    {
+      "step": 9,
+      "loss": 0.3199,
+      "scale": 32768.0,
+      "minutes": 2.9
+    }
+  ],
+  "val": {
+    "push": {
+      "acc": 0.6667,
+      "n": 12,
+      "by_type": {
+        "audio_segment": 0.8,
+        "image_ambiguous": 0.5,
+        "image_named": 1.0,
+        "multihop": 0.0,
+        "text_only": 1.0
+      },
+      "asked_rate_by_type": {
+        "audio_segment": 1.0,
+        "image_ambiguous": 1.0,
+        "image_named": 1.0,
+        "multihop": 1.0,
+        "text_only": 1.0
+      },
+      "needed_files_requested": 1.0,
+      "heavy_runs_per_q": 7.5,
+      "heavy_runs_encode_all": 7.5,
+      "photo_tokens_per_q": 160.0,
+      "photo_tokens_encode_all": 640.0,
+      "sec_per_q": 5.113
+    }
+  },
+  "total_minutes": 5.3,
+  "peak_gpu_gb": 15.39
+}

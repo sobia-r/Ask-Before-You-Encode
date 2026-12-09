@@ -1,0 +1,7 @@
+{
+  "split": "test_multihop",
+  "shard": 0,
+  "questions": 501,
+  "minutes": 205.9,
+  "peak_gpu_gb": 14.2
+}

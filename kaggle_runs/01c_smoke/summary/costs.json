@@ -1,0 +1,23 @@
+{
+  "siglip_image": {
+    "gflops": 34.0,
+    "ms_batch1": 284.37
+  },
+  "mnv3_image_preview": {
+    "gflops": 0.111,
+    "ms_batch1": 8.33
+  },
+  "whisper_30s_segment": {
+    "gflops": 59.72,
+    "ms_batch1": 588.26
+  },
+  "effat_30s_preview": {
+    "gflops": 1.084,
+    "ms_batch1": 49.19
+  },
+  "preview_share": {
+    "image": 0.0033,
+    "audio": 0.0182
+  },
+  "device": "cpu"
+}

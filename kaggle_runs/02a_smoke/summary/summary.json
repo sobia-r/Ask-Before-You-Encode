@@ -1,0 +1,153 @@
+{
+  "config": {
+    "bench_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01a-build-questions/benchmark",
+    "feat_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01c-cache-features/features",
+    "out_dir": "/kaggle/working/push",
+    "seed": 0,
+    "audio_preview": "effat",
+    "epochs": 1,
+    "batch_sessions": 2,
+    "grad_accum": 1,
+    "lr_lora": 0.0001,
+    "lr_new": 2e-05,
+    "mix_single": 2,
+    "warmup_steps": 1,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "max_tokens": 1024,
+    "save_every": 300,
+    "limit_sessions": 4,
+    "val_limit": 2,
+    "max_minutes": 0,
+    "device": "cpu",
+    "align_steps": 3,
+    "align_batch": 2,
+    "lr_align": 0.0002,
+    "align_warmup": 100,
+    "probe_every": 1,
+    "init_from": ""
+  },
+  "trainable_params_M": 48.43,
+  "steps": 2,
+  "train_minutes": 15.7,
+  "align_log": [
+    {
+      "align_step": 1,
+      "loss": 4.1416,
+      "media_gain": 0.2801,
+      "minutes": 2.2
+    },
+    {
+      "align_step": 2,
+      "loss": 2.2897,
+      "media_gain": 0.2072,
+      "minutes": 4.1
+    },
+    {
+      "align_step": 3,
+      "loss": 1.9301,
+      "media_gain": 0.1142,
+      "minutes": 6.0
+    }
+  ],
+  "val_after_align": {
+    "blind": {
+      "acc": 0.4444,
+      "n": 9,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_ambiguous": 0.0,
+        "image_named": 0.5,
+        "multihop": 0.0,
+        "text_only": 1.0
+      }
+    },
+    "construction_64": {
+      "acc": 0.4444,
+      "n": 9,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_ambiguous": 0.0,
+        "image_named": 0.5,
+        "multihop": 0.0,
+        "text_only": 1.0
+      }
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "epoch": 0,
+      "media_gain": -0.0063,
+      "hidden": 2.1407814025878906,
+      "shown": 2.1470515727996826,
+      "minutes": 6.2
+    },
+    {
+      "step": 2,
+      "epoch": 0,
+      "media_gain": -0.1505,
+      "hidden": 1.8622874021530151,
+      "shown": 2.0127556324005127,
+      "minutes": 9.7
+    }
+  ],
+  "media_gain_final": -0.1505,
+  "val": {
+    "blind": {
+      "acc": 0.4444,
+      "n": 9,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_ambiguous": 0.0,
+        "image_named": 0.5,
+        "multihop": 0.0,
+        "text_only": 1.0
+      }
+    },
+    "push_64": {
+      "acc": 0.4444,
+      "n": 9,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_ambiguous": 1.0,
+        "image_named": 0.5,
+        "multihop": 0.0,
+        "text_only": 0.0
+      }
+    },
+    "push_16": {
+      "acc": 0.6667,
+      "n": 9,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_ambiguous": 0.0,
+        "image_named": 1.0,
+        "multihop": 1.0,
+        "text_only": 1.0
+      }
+    },
+    "previews_only": {
+      "acc": 0.5556,
+      "n": 9,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_ambiguous": 0.0,
+        "image_named": 1.0,
+        "multihop": 0.0,
+        "text_only": 1.0
+      }
+    },
+    "construction_64": {
+      "acc": 0.5556,
+      "n": 9,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_ambiguous": 0.0,
+        "image_named": 1.0,
+        "multihop": 0.0,
+        "text_only": 1.0
+      }
+    }
+  }
+}

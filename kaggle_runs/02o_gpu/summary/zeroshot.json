@@ -1,0 +1,66 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "results": {
+    "blind": {
+      "acc": 0.446,
+      "n": 500,
+      "by_type": {
+        "audio_segment": 0.5467,
+        "global_count": 0.1176,
+        "image_ambiguous": 0.2736,
+        "image_named": 0.339,
+        "multihop": 0.1429,
+        "text_only": 0.8784
+      },
+      "mean_input_tokens": 64.7,
+      "sec_per_q": 0.152
+    },
+    "need_448": {
+      "acc": 0.724,
+      "n": 500,
+      "by_type": {
+        "audio_segment": 0.7467,
+        "global_count": 0.4118,
+        "image_ambiguous": 0.6887,
+        "image_named": 0.7373,
+        "multihop": 0.5143,
+        "text_only": 0.8784
+      },
+      "mean_input_tokens": 439.7,
+      "sec_per_q": 0.538
+    },
+    "need_224": {
+      "acc": 0.708,
+      "n": 500,
+      "by_type": {
+        "audio_segment": 0.7467,
+        "global_count": 0.5882,
+        "image_ambiguous": 0.6321,
+        "image_named": 0.678,
+        "multihop": 0.5714,
+        "text_only": 0.8784
+      },
+      "mean_input_tokens": 321.0,
+      "sec_per_q": 0.403
+    },
+    "need_112": {
+      "acc": 0.676,
+      "n": 500,
+      "by_type": {
+        "audio_segment": 0.7467,
+        "global_count": 0.7059,
+        "image_ambiguous": 0.5189,
+        "image_named": 0.6186,
+        "multihop": 0.6,
+        "text_only": 0.8784
+      },
+      "mean_input_tokens": 291.3,
+      "sec_per_q": 0.395
+    }
+  },
+  "gain_photo": 0.4067,
+  "gain_audio": 0.2,
+  "gate0_pass": true,
+  "peak_gpu_gb": 9.84,
+  "minutes": 13.9
+}

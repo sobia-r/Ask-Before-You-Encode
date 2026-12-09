@@ -1,0 +1,7 @@
+{
+  "split": "test_ambiguous",
+  "shard": 0,
+  "questions": 1002,
+  "minutes": 113.0,
+  "peak_gpu_gb": 14.08
+}

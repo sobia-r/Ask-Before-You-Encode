@@ -1,0 +1,7 @@
+{
+  "split": "vhs_multi_10",
+  "shard": 0,
+  "questions": 3,
+  "minutes": 4.2,
+  "peak_gpu_gb": 11.98
+}

@@ -1,0 +1,12 @@
+{"policy": "blind", "session": "val-000001", "turn": 0, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: What are they walking in?", "gold": "sand", "pred": "path", "ok": false}
+{"policy": "blind", "session": "val-000001", "turn": 1, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: Is there lots of snow?", "gold": "yes", "pred": "Yes", "ok": true}
+{"policy": "blind", "session": "val-000001", "turn": 2, "type": "image_named", "question": "About photo 1: On which side of the photo are the people?", "gold": "left", "pred": "Left", "ok": true}
+{"policy": "need_448", "session": "val-000001", "turn": 0, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: What are they walking in?", "gold": "sand", "pred": "snow", "ok": false}
+{"policy": "need_448", "session": "val-000001", "turn": 1, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: Is there lots of snow?", "gold": "yes", "pred": "Yes", "ok": true}
+{"policy": "need_448", "session": "val-000001", "turn": 2, "type": "image_named", "question": "About photo 1: On which side of the photo are the people?", "gold": "left", "pred": "left", "ok": true}
+{"policy": "need_224", "session": "val-000001", "turn": 0, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: What are they walking in?", "gold": "sand", "pred": "snow", "ok": false}
+{"policy": "need_224", "session": "val-000001", "turn": 1, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: Is there lots of snow?", "gold": "yes", "pred": "Yes", "ok": true}
+{"policy": "need_224", "session": "val-000001", "turn": 2, "type": "image_named", "question": "About photo 1: On which side of the photo are the people?", "gold": "left", "pred": "left", "ok": true}
+{"policy": "need_112", "session": "val-000001", "turn": 0, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: What are they walking in?", "gold": "sand", "pred": "snow", "ok": false}
+{"policy": "need_112", "session": "val-000001", "turn": 1, "type": "audio_segment", "question": "In the recording, between 0:00 and 0:30: Is there lots of snow?", "gold": "yes", "pred": "Yes", "ok": true}
+{"policy": "need_112", "session": "val-000001", "turn": 2, "type": "image_named", "question": "About photo 1: On which side of the photo are the people?", "gold": "left", "pred": "left", "ok": true}

@@ -1,0 +1,12 @@
+{
+  "questions": 6000,
+  "cheapest_right": {
+    "k16": 1584,
+    "blind": 2657,
+    "k256": 208,
+    "k64": 324,
+    "none": 1227
+  },
+  "minutes": 109.2,
+  "peak_gpu_gb": 11.98
+}

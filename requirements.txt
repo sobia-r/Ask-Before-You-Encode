@@ -1,0 +1,17 @@
+# Python 3.13. The versions pinned below are the ones the reported runs used (one NVIDIA T4, 16 GB).
+torch==2.11.0
+transformers==5.16.1
+peft==0.20.0
+torchaudio
+timm
+sentence-transformers
+datasets
+numpy
+scipy
+scikit-learn
+pandas
+pillow
+soundfile
+requests
+remotezip==0.12.6
+matplotlib

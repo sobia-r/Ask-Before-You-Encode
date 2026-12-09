@@ -1,0 +1,7 @@
+{
+  "split": "muirbench",
+  "shard": 1,
+  "questions": 1300,
+  "minutes": 215.7,
+  "peak_gpu_gb": 11.98
+}

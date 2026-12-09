@@ -1,0 +1,23 @@
+{
+  "siglip_image": {
+    "gflops": 35.417,
+    "ms_batch1": 7.1
+  },
+  "mnv3_image_preview": {
+    "gflops": 0.111,
+    "ms_batch1": 6.23
+  },
+  "whisper_30s_segment": {
+    "gflops": 87.368,
+    "ms_batch1": 10.95
+  },
+  "effat_30s_preview": {
+    "gflops": 1.084,
+    "ms_batch1": 8.84
+  },
+  "preview_share": {
+    "image": 0.0031,
+    "audio": 0.0124
+  },
+  "device": "Tesla T4"
+}

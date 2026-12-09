@@ -1,0 +1,7 @@
+{
+  "split": "test_mixed",
+  "shard": 1,
+  "questions": 1001,
+  "minutes": 185.3,
+  "peak_gpu_gb": 14.2
+}

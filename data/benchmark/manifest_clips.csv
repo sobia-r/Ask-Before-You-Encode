@@ -1,0 +1,1967 @@
+file_name,aqa_split,cats
+00214 supermarket entrance 1.wav,train,bell
+005 - Opening a can of soup.wav,train,
+005_musesdelight_charismatic-african-preacher.wav,test,
+01 A pug struggles to breathe 1.14.2008.wav,train,dog
+01 barreau bunker original.wav,train,bell
+01 residential elevator with door open and close.wav,test,
+"01-31 Footsteps, Wood, Barefoot, Jumps &amp; Scuffs.wav",train,
+01-bottle-water-sparkle.wav,train,
+01058 main street walk.wav,train,
+020220_00.wav,val,water
+0211_170236 walk downstairs.wav,val,
+0221 Bar_terrace.wav,val,
+0232 Street_birds_2.wav,train,bird;door
+024_House_InsideCarEngineStart.wav,test,car
+02668 stripwood noises.wav,train,
+0346 Traffic_at_Sindang.wav,train,car;motorcycle
+04-Bakken_GamblingMachines_Hall.wav,train,
+0401 Traffic_light_sound.wav,train,bird;car
+05 hn_PittsPennLincoln.wav,train,car
+05-Bakken_Distant-Ambience.wav,train,
+05769 carpenter&#39;s workshop ambience.wav,val,
+061215_chalice_well_cascade_okm2_t02eq.wav,train,water
+070821_flsp_bog01.wav,test,bird
+070821_flsp_trail03.wav,val,bicycle
+070821_flsp_trail05.wav,train,bird
+07_Lanes_Island_Ambient2_44_16.wav,train,bird
+08-Garage Opening-consolidated.wav,val,door
+080101-042_pasa el tren.wav,train,bell;train
+0804_094043 metal grinding or drilling 30secs.wav,train,
+080902_00_machine_generators.wav,val,
+080912_00_grinder_wood.wav,train,
+"09-07-16_1757_Afurada, next to the water in the habour.wav",train,water
+100121.wav,val,
+10_lightning_kohchang.wav,test,
+110422_village_dusk.wav,val,bird;dog
+110709_05 goma exhibit.wav,val,
+110724_inriversidemus1.wav,val,
+1122thrum.wav,val,
+12 noon church-bell 140310_0121.wav,val,bell;bird
+120127_0000 train-interior-conversations.wav,train,
+120720loudestthunder.wav,train,
+12_Ambient_Quarry_High_44_16.wav,train,
+13. Crushing tin can.wav,val,
+130915 - Interior-Hard Rain with 2 Skylights.wav,train,
+131227_strumyk_1.wav,test,water
+13_waiting_chitwan.wav,val,bird
+14.12.2011.002.wav,train,bird;car
+1400 am static.wav,test,train
+140728_Vlissingen_City_Center_Church_Chimes.wav,train,bell
+140912-King-Harry-ferry-setting-off.wav,train,water
+150209 Trevor Webb Air Cyclinder.wav,train,water
+160170_Wind Blowing door_OWI.wav,train,
+160717 HSN fishing boat passing by.wav,train,water
+160903 Dunrobin Croquet.wav,train,
+160917-eichelherr000.wav,val,bird;water
+161006_0075 creaking floor -nr.wav,train,
+17-Year Cicada Mating Call.wav,val,
+1990 repetition brass-band 01.wav,train,
+2 08 Br Lib 2 amb kids.wav,train,farm_animal
+2 crickets chirping during a summer evening in the city (with traffic noise).wav,train,
+20060129.marshes.03.wav,train,bird
+20060426.marsh.crikets.day.stereo.02.wav,train,bird
+20060426.marsh.house.ambiance.wav,train,airplane;bird
+20060523.grassland.wav,test,bird;water
+20060613.chicharras.wav,train,bird
+20060802.waders.truck.wav,train,bird;car
+20060810.peters.clock.02.wav,train,
+20061022.upstairs.wav,train,door
+20061124ParadeCHS.wav,test,
+20061205.washing.machine.filling.wav,train,sink;water
+20061205.washing.machine.wash.wav,train,
+20061208.waves.02.wav,train,water
+20061214.wrench.02.wav,train,
+20061215.early.morning.wav,train,bird;dog
+20061224.car.starting.wav,train,car
+2006_04_16_water_and_frogs_colliure.wav,train,water
+20070128.turbine.wav,train,
+20070303.duck.wav,test,bird
+20070406.car.engine.00.wav,train,
+20070719.plaza.nueva.wav,train,
+20070819.fjord.beach.00.wav,train,water
+20070824.supper.wav,val,
+20071229.cooing.wav,train,
+20080416.bunting.wav,test,bird
+20080416.buzz.stereo.wav,val,bird
+20080504.birdsong.wav,train,bird
+20080505_1306playground01.wav,test,bird
+20080614.bells.wav,train,bell;bird
+20080918.boots.door.wav,test,door
+20080928.rain.scooter.wav,train,motorcycle
+20081130_walking_in_snow.wav,val,
+20081130_walking_in_snow_with_snowshoes.wav,test,
+20081228.rain.wav,train,car
+2009-07-17_1047_Mercado Bolhao between butcher&#39;s and beans.wav,train,
+"2009-07-23_1730_Serralves, Fountain recorded between the fountains.wav",train,airplane
+20090102.street.noise.wav,train,
+20090105.crowd.drums.wav,train,
+20090105.frying.03.wav,train,
+20090407.airplane.wav,test,airplane
+20090407.cricket.real.close.wav,val,
+20090407.toy.train.01.wav,val,
+20090412.bell.strikes.12.wav,test,bell
+20090501.horse.neigh.wav,val,bird;dog;farm_animal
+20090619.air.conditioner.wav,train,
+20091211.barking.stairs.wav,test,dog
+20091212.motorcycle.wav,train,
+20091217.18.chains.wav,test,car
+20091224.bells.01.wav,val,bell
+20091224.bells.02.wav,train,bell
+20091225.garage.door.wav,train,door
+20091225.rain.01.wav,train,water
+20092007.strike.wav,train,
+20100110.kitchen.wav,test,
+20100117.beeps.00.wav,train,bird
+20100307.subway.train.wav,train,train
+20100401.brussels.01.wav,train,bell
+20100418.marshes.storm.01.wav,train,bird;water
+20100422.waterfall.birds.wav,train,bird
+20100423.river.02.wav,train,water
+20100515.park.ambiance.02.wav,val,bird
+20100801.wharf.silence.night.wav,val,dog;water
+20100802.sawing.wav,train,
+20101121.sanlucar.market.wav,train,
+20101228.street.wav,train,
+20101228.teens.wav,test,
+20110121_cranes.wind.wav,train,bird
+20110121_stream.MS.wav,train,water
+20110220_churchbell.wav,test,bell;bird
+20110805_forest.crows.07.wav,test,bird
+20111208_beauty.and.3.beasts.wav,train,bird;car;water
+20120715_ourense.bell.01.wav,train,bell;bird
+20121014_boat_tour_01.wav,test,bird;water
+2012check_run.wav,val,car
+2013-03-28 rain in the rainforest.wav,val,water
+20130326_caged.birds.01.wav,test,bird
+20130327_valparaiso.traffic.02.wav,test,car
+20130405_wooden.stairs.floor.01.wav,test,
+20130406_tourists.06.wav,train,
+20130418_stream.09.wav,val,water
+20130723_Rain1.wav,test,car
+20130723_Rain2.wav,test,
+20140210FallingIce.wav,test,
+20140809_cruzul.river.wav,train,
+20141026 Bangkok House Traffic Thunder Bird 01.wav,val,bird
+20141026 Chihuahua Barking Licking 01.wav,train,dog
+20150330_09.passing.car.day.wav,train,airplane;bird
+20150720_boat.engine.wav,val,boat;water
+20160302_04.ushuaia.train.wav,train,car;train
+20160506_sharpening.02.wav,test,
+20160718_fountain.03.wav,test,water
+20160922_passing.lorry.marshes.wav,test,train
+20161126_rain.74.wav,train,water
+27 hn_birdspecking.wav,test,bird;car;water
+3. Ambience interior car windy.wav,test,
+30 seconds after (Mike Marsh).wav,train,phone
+31 hn_door4.wav,train,door
+37_night_kasanga.wav,train,water
+3trump.wav,val,
+41. hangers on rack.wav,train,
+41_STEAM.wav,train,
+5 minutes of White Noise.wav,train,
+53 blackhead_minifjord_closeup.wav,test,airplane;sink
+8 minutes in one.wav,train,
+AC Unit.wav,val,
+AGFA_1.wav,val,
+AM static.wav,test,bird
+AMB_COLE.wav,val,
+AMB_EXT_PARK_SUMMER_DAY_LOOP.wav,test,bird;car
+AMB_swamp_summer_night_fish_insects_00.wav,test,water
+"ATM-LES-CIST-1,50.wav",train,bird
+AbdnC_KingStPelican_120225.wav,train,
+Afternoon Suburb Calm.wav,test,bird;door
+Ahr river.wav,train,water
+Air condition running.wav,train,
+Air raid siren_rising.wav,test,bird
+Airplane Overhead.wav,val,airplane
+Airplane indoor ambience .wav,test,train
+Alaska Airlines.wav,train,
+Aldgate Christians.wav,train,
+Alexanderplatz talking shouting people.wav,train,
+Alps village field-recording distance.wav,test,
+Amb Resid Ext 001.wav,train,car
+AmbianceBackyard_Quiet_bip.wav,train,bird;car
+Ambience - Cattle Barn - Busy - 96kHzhg.wav,test,
+Ambience - General Farm - 96kHz.wav,train,farm_animal
+Ambience - Generator.wav,train,
+"Ambience - Merri path, trees and birds, gentle wind take 2.wav",val,bird;car
+"Ambience - Merri path, trees and birds, gentle wind.wav",train,bird
+"Ambience - St Kilda Beach - waves lapping rocks, people nearby, seagulls.wav",val,bird;water
+Ambience Night crickets.wav,train,bird
+Ambience Urban park fountain early evening.wav,train,car;water
+Ambience birds.wav,train,bird
+Ambience with Train.wav,test,car
+Ambience_hum_tuning fork.wav,test,bell
+Ambient_Winter.wav,train,
+Ambulance Siren.wav,train,
+Anchor Chain.wav,train,
+Anti Air Gun (3 Sounds).wav,test,
+April dawn chorus Sydenham Hill.wav,val,bird
+April_2004_garden_birds01.wav,train,bird
+Arch Leaf.wav,test,
+Art Gallery Tone.wav,test,
+Atlantic Ocean Waves.wav,val,water
+Atmo Wartehalle2.wav,train,
+"Atmos beach regular waves hit shore, birds mono.wav",val,
+Atmos with Distant Boobook Owl.wav,train,bird;water
+Atmosfera Miasto Spokojna dzielnica rano.wav,val,car
+Atmosphere - City Fountain (Loop).wav,train,water
+Atmosphere on road in London.wav,test,car
+"Auto, ajo vedessa, maastossa _ A car, jeep, atv, slow drive on a difficult, wet terrain, brief stop.wav",train,
+AutoViolinTest New Blast.wav,train,
+Autumnal Ambient 24 Bits 48 Khz.wav,val,boat;car;water
+Avion.wav,val,airplane
+B13h35m19s11jan2008.wav,train,
+BANISTER_FLOOR CREAK.wav,train,
+BOILING WATER COOKING.wav,train,water
+Babble of Frogs 001.wav,val,bird
+Backhoe.wav,train,
+Backyard Gate.wav,train,
+Backyard nature.wav,train,bird;water
+Bag.wav,train,
+Baking Tray Hits.wav,train,
+Baking dish picked up put down.wav,train,
+Balloon Game at Arlington Heights Carnival.wav,test,
+Basement Water Pump.wav,val,water
+Bath 01.wav,val,water
+Bathroom.wav,val,car
+Bathtub_Water-drain.wav,val,water
+Bathtub_water-gentle-swish.wav,train,water
+Bathtub_with_Foam.wav,train,toilet;water
+Beach Wave Ambince .wav,val,water
+"Beach Waves, Praia Grande.wav",train,water
+Beach_SaintJeanDeLuz_France_Waves_Kids_People_xystereo.wav,test,water
+Bear Last Audio.wav,train,dog
+Bedroom Door Knocks.wav,train,door
+Beer Pong Sounds ball table and cups.wav,val,
+Before-after remix of 117041__joedeshon__keys_in_ignition_warning.wav,train,
+Bell_Hotel_desk.wav,val,bell
+"Bells of St Alkelda&#39;s Church, Giggleswick, England.wav",train,bell
+Bicin_Diputacion_Day_22-03-2009.wav,test,bicycle;car
+Bicycle Chain Accel Crash.wav,test,bicycle
+Bicycle bell.wav,val,bell
+Binding my thesis.wav,train,
+Bird Ambience.wav,test,bird
+Bird Effects ME.A2.wav,train,bird
+Bird Song.wav,train,bird;car
+Bird-slips-out-of-egg.wav,test,bird
+BirdCallBackyard2016Long.wav,train,bird
+Birds Chirping ME.A1.wav,train,water
+Birds Chirping outside Krucifix Productions Sound Effects.wav,train,bird;car
+Birds Singing in a Small Town During Morning.wav,test,bird;car
+Birds and ducks -Delta del Llobregat.wav,train,bird;car
+Birds in Pujipor.wav,test,bird
+Birds in a forest.wav,train,bird
+Birds in the city 1.wav,test,bird
+Birds near pond.wav,val,bird;water
+Birds of Klein Profijt.wav,val,bird
+Birds&amp;Wind.wav,train,bird
+Birds-Crow &amp; Song Birds.wav,val,bird
+Birds_and_Water_Filling_Rain_Barrel.wav,train,water
+Birdsong2.wav,val,bird;car
+Bizzare Atmosphere.wav,test,
+Blackbird sounds.wav,test,bird;car
+Blackbird tweet with waterfall background.wav,test,bird;water
+Blackcap.wav,train,bird
+Blowing on Microphone.wav,train,
+BlueJay.wav,test,bird
+BobKessler-Metal Bangs.wav,train,
+BobKessler-Spinning Tin Top.wav,test,
+Bobby-Car Hooting.wav,train,car
+Boiler and kitchen hood.wav,train,
+Boiling a cup of water.wav,test,airplane
+Bonnet Macaque Alarm Call @ GoaMarch 9 2013.wav,train,bird
+Booklet_-_Leaf_through_01_L_Close_R_Distant.wav,train,
+Boom_Folie_NoiseOnGlass.wav,test,
+Boom_Folie_PlayingWithCurtains.wav,train,
+Bottle Open Pour Fizz.wav,train,
+Boulevard SummerRiver calm 01 NL 160905_0961 0962.wav,test,bird
+Box of sweets.wav,test,
+Box opened.wav,train,
+BoyRacer.wav,test,motorcycle
+Breaking Glass .wav,val,
+Brush 01.wav,test,
+Brushing teeth at a medium pace.wav,train,
+Brushing teeth.wav,test,sink;water
+BsAS_Tren01.wav,train,bell;train
+Bubbles water.wav,test,sink;water
+Buddhist Bells.wav,test,
+"Budolfi Cathedral, Aalborg, DK, 1900hrs.wav",train,bell
+Building Site.wav,val,
+BulletJuneEdited192012.wav,test,
+Burco Conveyer Toaster running.wav,train,
+Burleson01.wav,train,farm_animal
+Bus Pulls Away.wav,test,door
+Bus driving.wav,train,car
+Bus(Drive.Reverse)_1-2.wav,train,
+Bus3.wav,train,car
+Busy Playground.wav,test,bird
+By ther blacksmith-002.wav,test,sink
+CAGE ELAVATOR MUMBAI.wav,val,
+CAR_WASH.wav,test,water
+CONSTRUCTION SAW.wav,train,
+CONTACT MIC BOILING WATER 01.wav,train,
+CR FunnyMachine.wav,val,
+CRAZY.BIRDS.VERY.ACTIVE.WYOMMING.wav,train,airplane;bird
+Cable Car Ride Birds.wav,val,door
+Cable rustling 1-01.R.wav,train,
+Cafeteria Ambience.wav,val,sink
+California morning birds singing.wav,test,bird
+Calle pequena.wav,train,
+Calle.wav,val,car
+Calm Mediterranean Sea.wav,train,water
+Calm down-town morning 02 150722_0706.wav,train,bird;water
+CalmWaves SandBeach 03 EQ 130430_03.wav,val,water
+CamelTalk.wav,train,
+Canada Geese Squawk on a Pond with a Fountain.wav,test,bird;car
+Canarian_Bird_In_Cage_Singing_1.wav,train,bird
+Car Driving.wav,train,car
+Car Engine 1.wav,train,car
+Car Engine Idling.wav,val,
+Car Windshield Wipers.wav,test,
+Car interior driving 1.wav,train,
+Car passing.wav,train,car
+Car starts in garage.wav,train,car
+Car up over canal bridge.wav,train,car
+Car vs. Freight Train.wav,test,car;train
+CarFerrySeaDogsPeople.wav,train,dog
+CarInterior_RRx_WaitToTurn_FinalPark.wav,test,car;door
+Cardiff Bay fireworks.wav,test,
+Carillon - GoSoundtrack.wav,test,
+Carillon Zuiderkerk Amsterdam.wav,test,bell
+Carrer de Pons i Gallarza.wav,train,
+Cars_bridge.wav,test,airplane
+CassetteDeckOpenClose.wav,test,
+Cat Eating Wet Food (Purring at start but not throughout).wav,train,
+Cat Meowing.wav,test,cat
+Cat and Rain.wav,train,cat;water
+Cat purring quietly.wav,train,cat
+Cathedral Sqaure buskers.wav,train,
+Centurion Suburb Evening.wav,val,bell;bird;water
+Centurion Suburb Night.wav,train,
+ChainLodingBayDoor01.wav,val,door
+Chainsaw Crosscutting  3.wav,test,
+Charleston Campus Summer.wav,val,
+Chicharra1.wav,test,bird
+Chime-Ball.wav,val,bell
+Chime.wav,train,bell
+Chopping Vegetables.wav,val,
+Chopping parsley.wav,train,
+"Cicadas (Euboea, Greece).wav",train,bird
+Cicadas .wav,test,
+CicadasAPedreira.wav,val,bird
+City Bus.wav,train,car
+City-Park Nightingale SHORT 140420_0160.wav,train,bird
+CityPark Evening Moerputten NL 130510_01.wav,val,bird
+Cityscape 02 090617.wav,train,car
+Cityscape 04 090617.wav,test,
+Cityscape Ferries 100208.wav,train,water
+Cityscape construction site 2 100304.wav,test,
+Class 66 At Aliwal Lane Crossing Whittlesea.wav,train,airplane;train
+Clatter.wav,test,
+Clinking Glasses.wav,train,
+Clock.Windup.Bell.Antique.wav,train,
+ClockTicking.wav,train,
+Close Cracking Thunder.wav,train,
+Clothing_ShirtsandPants_Rustling.wav,val,
+Coffee Machine Trickling.wav,train,sink;water
+Coffee Maker Brewing.wav,train,
+CoffeeShopChatter.wav,val,
+Coffeehouse Ambience Burlington VT 0112xx.wav,val,door
+CoinSpin.wav,train,
+College Hallway ambience.wav,train,
+"Collingwood bees, bumble bees.wav",train,bird
+Collob church bells 2.wav,train,bell
+Concrete Stairs.wav,train,
+Construction Sounds.wav,test,
+Construction Zone.wav,test,car
+Construction work in progress.wav,train,
+Conversacion Punjabi.wav,val,
+Cooking on Gas.wav,test,car
+Cooking rice.wav,test,airplane
+"Copper Tea Kettle, water, boil, whistle_1.wav",train,
+Corn Husking Sequence x2.wav,test,
+Cornell Big Cheer.wav,train,
+Cornflour Snow.wav,train,
+Count down and drive away car rally gravel.wav,train,car
+Country Porch Crickets.wav,train,
+CountrySideSummerEvening.wav,train,bird;dog
+Coyote -crickets &amp; dogs in a pine forest mid night .wav,train,dog
+Creacking Oak 6bft  SHORT 130418_00.wav,test,door
+Creaking pier.wav,test,water
+CreakingNoise.wav,train,
+"Creaky wooden steps, down and up.wav",test,
+Creek 115.wav,train,water
+Crepe Making.wav,train,door;water
+Crickets and dogs barking at night in a residential district of Tucson. City and cars in the far background.wav,train,bird;dog
+Crickets in the night.wav,test,bird
+Crickets indoors.wav,train,bird
+Crinklng and opening packet of potato chips.wav,train,
+Crisps_open &amp; crunching.wav,train,
+Crow noise.wav,train,bird
+Crowd Walla_Close Perspective.wav,train,
+Crowd in a local market.wav,train,
+Crows.wav,train,bird
+"Cruiseship - inside, crew cabin at night.wav",train,
+Crunching Grass.wav,val,bird
+Crunching sticks with feet.wav,val,
+CrunchingHinge.wav,val,
+Crunchy Footsteps.wav,val,
+Crunchy walk on pebbles.wav,val,
+Cualquiera.wav,test,door
+Curtain.wav,val,
+Curtains.wav,test,
+CuttingOnion.wav,train,
+DAB RADIO FREAK OUT.wav,train,
+DC Metro - Interior 1.wav,train,car
+DH12_139_CentStat11_out.wav,train,bell
+DIDGERIDOO 05.wav,train,
+DR-100_0016_CPH train station_01.wav,train,
+DR0000_0020.wav,val,water
+Davis 1.wav,train,
+Davis.wav,val,
+Dawn chorus - Makvaneti.wav,train,bird
+Dawn-with-a-Pheasant.wav,train,bird
+Dawn_chorus_5AM.wav,train,bird
+DePanne.wav,train,water
+Deltic Diesel Train Departure~Irwell Vale Halt~Bury.wav,train,train
+Deplacez-vous.wav,val,
+Diesel Engines Approaching Cajon Pass.wav,train,train
+Diesel train arrives and departs 2.wav,train,train
+Dinosaur Footsteps-01.wav,val,
+Distant train with birds.wav,train,bird;car;train
+Distorted AM Radio noise.wav,val,
+Diving Bell 1.wav,train,bell
+DlyFeedback.wav,train,keyboard
+Dog Barking .wav,train,dog
+Dog and crow under the rain in the alpine forest.wav,train,bird;dog;water
+Dog escapes from the room.wav,val,dog;door
+Dog whining.wav,train,dog
+Door Handle and Lock.wav,train,
+Door Slam.wav,val,door
+Door creaking.wav,train,door
+Door opening_closing.wav,train,door
+Door.wav,train,door
+DoorSqueak.wav,val,door
+Doorbell harsh.wav,val,bell;phone
+Drawers opening and closing.wav,train,
+Dribbling water.wav,train,sink;water
+Drill press.wav,test,
+"Driving, traffic, construction.wav",train,car
+Drumming on a wine glass.wav,val,
+Durango-Silverton RR Dec 01 I 24 bit.wav,train,train
+Dutch air raid 140804_0338.wav,train,car
+EQUIP_expressoMaker_01.wav,train,
+EXT STREAM DAY (WITH GEESE) 96K.wav,train,bird;water
+EXT Steel works far.wav,train,
+"Early morning in back garden (birds, faint traffic) - DR-100 (omni) - amplified in audacity.wav",train,bird
+Echo Garage Door.wav,train,door
+Edit Radio .wav,val,
+Eerie Shimmer.wav,train,bell
+Elbe near Ovelgoenne.wav,val,boat;water
+Electric Train Interior Atmos.wav,test,train
+Elevator goes up.wav,train,door
+Elevator sounds.wav,train,door
+Elizabeth Evans Park - Mount Dora - June.wav,val,bird
+Elysian Park - Picnic Area 2.wav,val,bird;car;dog
+Enduro Motocross - (Kouri Forest - Salonika) 16.03 11.05.wav,train,bird
+Erny vs Deadman4.wav,test,
+Escalators.wav,val,
+Evening Atmosphere #2.wav,val,bird;dog
+"Ext, distance village, light wind in tree-01.wav",test,
+Ext-amb_park_late-fall_distant-gun-shot_Distant-Child-shouting.wav,test,car
+Exterior Prius In Stop Away series w door open and beeps at head.wav,train,door
+Eyelit cabinet.wav,train,
+F907 Church prayer f.wav,test,
+FISCHER_ZOE-2016_2017_forest-walk.wav,train,
+FM Radio Tuning Sweep.wav,val,
+FOLEY_Ext_Garbage_Hauling_001.wav,val,
+FOOTSTEPS_005.wav,test,
+FOREST-SOUNDS.wav,test,bird
+FP_Drainage_System_Water_Drip.wav,train,water
+FP_Flock_of_Birds.wav,train,
+FP_Refrigerator_Door_Squeak.wav,test,door
+FR.BirdChatAmbience.26.wav,train,bird
+Face slap CsG.wav,test,
+Fairground 2 Ghost ride.wav,test,
+Family Reunion Side B Original.wav,train,
+Fan_Ventilation_Stereo 2.wav,train,
+Fantasy Ambience.wav,test,
+"Fast food soda with ice, sip slurp straw.wav",test,
+Fast stream _ small river.wav,val,water
+Fast typing on a mechanical keyboard.wav,train,keyboard
+Faucet Running.wav,train,
+Fence Hit_City ambience night.wav,val,
+Fergus Whining.wav,train,bird;dog
+Feria.wav,train,bird
+Ferry I.wav,train,airplane
+File clicking open.wav,train,
+Filing Nails.wav,test,
+Finch.wav,train,bird
+Fitness studio _ Gym ambience. Weights and equipment.wav,val,
+Flat door action.wav,train,door
+Flipping Coin Can.wav,val,
+Flipping Pages.wav,train,
+FlushToilet.wav,train,sink;toilet;water
+Fly_versus_Lamp.wav,train,
+FlyingOnAPlane.wav,train,train
+Foley Footsteps - with processing.wav,train,
+Foley Radio Gibberish.wav,train,
+Foley pick up gun on wood 01.wav,train,
+Footdrags Dirt.wav,train,
+Footsteps - concrete - OD - B.wav,train,
+Footsteps Dirt 01.wav,train,farm_animal
+Footsteps Dress Shoes Wood Floor.wav,test,
+Footsteps Gravel Trainers Running 96Hz 24 Bit.wav,train,
+Footsteps On Squeaky Wood Floor.wav,test,
+Footsteps Walking in Forest tractor in background-1.wav,train,bird
+Footsteps Walking in Forest-1.wav,train,
+Footsteps on Rocky Terrain.wav,val,
+Footsteps on Wet Pavement_1-2.wav,test,
+Footsteps outside - Including ambience.wav,train,bird
+"Footsteps, Muddy, E.wav",test,
+FootstepsOnWoodFloor.wav,val,
+FootstepsUpstairs.wav,train,
+Footsteps_Carpet.wav,train,
+Footsteps_Sneakers_Wet Sidewalk-01.R.wav,train,
+Footsteps_Squeeky_Wood.wav,train,door
+Forbidden Purr01.wav,train,cat
+Forbidden Purr02.wav,train,
+Forest Birds .wav,val,bird
+Forest murmur .wav,train,bird
+Forest with Squirrel.wav,test,water
+Fountain 1.wav,train,water
+Fountain Trompenburg 090928.wav,train,water
+Fountain_1.wav,train,water
+Fowl - Chatter 1 - 96kHz.wav,test,bird;water
+FranklinStoveDoorGroansandHits_RX.wav,train,
+Frogs in town.wav,val,bird
+Fryers Forest - Powerful Owl (Ninox Stenua).wav,test,
+Fuente Cotino 2.wav,val,water
+Fuente_collserola_bcn.wav,train,water
+Galactic signal 3.wav,train,
+Galaktisk time signal.wav,train,bell
+Garage Doors Opening_Closing.wav,val,door
+Garbage Truck.wav,test,door
+"Garbage truck, celaring glasscontainer.wav",train,
+GarbageTruck.wav,train,
+Garden Birds 3.wav,test,bird
+Garden ambience.wav,train,bird
+Gate open and close.wav,train,door
+Gazpoile_long.wav,train,airplane;door
+Geese - Chatter 1 - 96kHz.wav,train,bird;door
+Geese1 - (Apollonia&#39;s sPA) 18.44 05.10.wav,train,
+Gentle rain outside balcony street noise.wav,test,car
+Geyser ambience and turn off.wav,train,
+Giant 1.wav,train,
+Gibbons of Dusit.wav,test,
+"Gibraltar Mountain (apes, birds).wav",train,bird
+Glass Bottles rattle and chink.wav,train,
+Glass Chandelier Rattle.wav,val,
+Glass bag drops.wav,train,
+Glass bottles in and out of a basket.wav,test,
+Glass jar on board.wav,train,
+Glass pieces smashed.wav,train,
+Goldfinch and traffic.wav,train,bird;car
+Gong bashing repetitively with resonance.wav,train,
+Grackles.wav,test,bird
+Grammar school kids screaming _ Berlin-Wedding.wav,train,bird
+Grand Prix 2.wav,train,car
+Grand Union Canal Kensal Green.wav,train,bird
+Grasshoppers_and_wind1.wav,train,bird
+Gravel Crunch.wav,train,
+Gravel_Sand Walking 1.wav,test,
+Gravel_Sand Walking 2.wav,train,
+Greater Spotted Woodpecker.wav,train,bird
+Greek Habitues - (Evosmos - Salonika) 16.18 28.09.wav,test,
+Greeting Card Foley.wav,train,
+Grinder.wav,train,bell
+Group running in sync on concrete.wav,train,
+Growing Hum.wav,test,
+Growling and Barking Dog.wav,train,dog
+GuardDog1.wav,train,bell;dog;door
+GulfWaves2.wav,train,water
+Gulls at beach.wav,val,bird
+Gulls in Park next to Barce.wav,train,bird;car
+Gurgling.wav,train,water
+Gym&#39;sHall.wav,train,door
+Half bathroom with some toilet noise.wav,train,sink;water
+Hallway Room Tone with shower in background.wav,val,water
+Hamamatsu-birds-central-station.wav,train,bird;car
+Hamamatsu-traffic-light-1.wav,test,bell;car;door
+HammerDrill.wav,val,
+Hand Basin Water.wav,train,water
+Hanoi street walking.wav,val,motorcycle
+HarleyDavidson.wav,test,motorcycle
+Hatched.wav,train,bird
+Heat.pump.aquaculture.hatchery.wav,train,door
+Heavy Rain 1.wav,val,
+Heavy Rain in the suburbs.wav,train,
+Heavy Wind on Microphone.wav,val,water
+Heavy rain - some people 2.wav,train,
+Heavy rain and thunder in Oklahoma.wav,train,
+HeavyRain.wav,val,water
+High pitched drilling.wav,train,
+High_Stone_walk.wav,train,
+Highway Ambience.wav,train,car
+Hiss of a Tilley pressurised paraffin (kerosene) lamp.wav,train,bird;water
+Hitting baseball w. wooden bat.wav,val,
+Horny cats - and people at late night in a back alley.wav,train,cat
+Horse_Hooves_Hard_Floor_Interior.wav,test,
+Hospital corridor.wav,train,
+"Hotel automatic skylight open and close, faint sirens nearby.wav",test,
+House_kettle boil_whistle.wav,test,
+Household - Atmos - Wind Through Window.wav,test,
+Howling Storm.wav,val,
+Humming of a fan.wav,train,car
+Hwy84Westbound2A.wav,train,car
+Hydrophone_Newport Footbridge Fountains 06.wav,train,water
+"ICE passing by, then an ambulance with siren.wav",train,car;train
+IKEA_Cafeteria.wav,test,
+INT Bedroom tone 1.wav,train,
+INT Bedroom tone 4 with bird.wav,train,bird;water
+"INT Factory budimka, pozega.wav",val,
+Iceland2013_Stokkur.wav,test,water
+Icy rain.wav,test,dog
+Idling Truck at Loading Dock.wav,test,car
+In Car Driving with Open Window.wav,train,car
+Index Card Flips (handle business paper mvmt) 02.wav,test,
+"India Divali Celebration Night (Fireworks, Voices, Traffic).wav",train,car
+India Streets Bangalore City (Tuktuk Ride).wav,train,car
+Industrial Heating Vent.wav,train,
+Inner City Bees.wav,test,bird
+Insects 3 with dog.wav,train,bird;dog
+InsectsSummerSwellingAug16th2013.wav,test,bird
+Inside the circuit.wav,train,
+Int. Car Drive 1.wav,train,
+Interior Plane Taking Off.wav,train,
+International Harvester Scout II.wav,val,car;train
+JM_HOME&amp;OFFICE_Shower 01 - Taking a shower.wav,test,water
+Japan_Tokyo_Shinjuku_Street_Promoter_Yelling_City.wav,test,car
+Jet Engine 1.wav,test,airplane
+Jr High Hallway Front.wav,train,
+"Julian&#39;s Door - open and close, hinge only.wav",train,door
+Jumping onto a hard floor with shoes and some walking sounds.wav,test,
+KOOKABURRA..WAV.wav,train,
+Kaffemaschine_1.wav,test,
+Kali Temple Soundscape.wav,test,
+Ketchup Farts.wav,train,
+Kettle Boil.wav,train,
+Kiddie Train.wav,test,train
+Kids chatter Primary School Birmingham UK.wav,train,
+"Kingdoms of the Night (A Virtual Walk-Through of the Swamp, Sans Feet.wav",train,bird;water
+Kings Cross street sounds.wav,train,car
+Kitchen Clock Ticking 2.wav,train,
+Kitchen Noise From Distance.wav,val,sink
+Kitchen fan.wav,train,
+Kitchen faucet running fast and slow and filling glass of water.wav,test,sink;water
+Kitchen meal.wav,train,
+Kitchen sink jam.wav,train,sink
+Kitchen.PlatesSraping.Faucet.wav,train,
+KnifeScrapingWoodWhittling.wav,train,
+Knocking at door.wav,train,door
+Kobe-train-announcement-and-arrival.wav,train,door;train
+Kocking door and open door.wav,val,door
+"Koeien, R4 en riet Lichterveldestraat.wav",val,bird;car
+"Kortedala, Gothenburg - By night - Police sirens and surroundings.wav",val,car
+Krankenwagen _ German Ambulances Passing by...wav,test,
+Kung Fu Clothes Hits and Clothing Sounds.wav,test,
+LA Rain.wav,test,
+LONG APPLAUSE.wav,train,
+La Barca i La Tempesta.wav,val,bird;door
+La cuina del institut.wav,train,
+Lake At Night.wav,train,bird
+Lake Wars_extract.wav,train,water
+LakeSide2.wav,test,bird
+Lakeside.wav,train,bird
+Lambs.wav,val,bird
+Landstraenverkehr bei Regen 3.wav,train,car
+Large Splashes.wav,test,water
+Large crowd applause.wav,train,
+Laser printer.wav,test,
+Lassen.wav,train,door
+Le Verdon fountain.wav,train,water
+Leeds City Centre-Busses.wav,train,
+Lekkers Ambience.wav,train,
+Les_Feuilles_Mortes141020.wav,train,
+Library Ambience_large space.wav,test,
+Library with Light Chatter.wav,val,
+Light Rain Home2.wav,train,water
+Light to heavy Rain.wav,test,
+LightRainOctober31st2015.wav,test,water
+LightRaininPinesMarch302013.wav,val,
+Lincoln Nebraska Tornado 5 9 2016.wav,test,
+Little sreet behind a terrasse cafe.wav,test,car
+LittleChild_WoodenFloorFootsteps_01.wav,train,
+Liverpool St Station main hall.wav,test,
+Living Minute - Winter Thaw.wav,train,water
+Living Room Room Tone.wav,train,water
+Llantas_rechinando.wav,test,car
+Lluvia 1.wav,test,
+Lluvia agosto 2011.wav,val,car
+Loading old cobbles.wav,train,
+London Overground train (interior) approaches Victoria Station.wav,test,train
+London Street.wav,train,
+London Underground- tube train at station.wav,train,train
+LondonTraffic.wav,val,
+LoneCricketInFallBasement.wav,train,bird
+Long Fuzz.wav,train,airplane
+Lots of Geese.wav,test,bird;dog;farm_animal
+MAN BREATHING.wav,train,
+MISC_Int_Cat_Purring_002.wav,test,cat
+MISC_Police_Siren_Int_Onboard_003.wav,train,car
+MVI_4002-B.wav,test,train
+Maas 03 100215.wav,train,car;water
+Machete vs frying pan 2.wav,val,
+Machetes sliding 2.wav,test,
+Machine Hum Clean.wav,train,
+Manwe-metal_tools_on_concrete.wav,train,
+Marcher_feuilles.wav,train,
+Mariehamn_frogs.wav,test,
+Marker Writing on Paper.wav,test,
+Marker on Board.wav,train,
+"Marratxi_Melding_1e trein van spoor 2_is met bestemming_Palmamelding, dat trein op alle tussengelegen stations zal stoppen_100311.wav",train,bell
+Mechanical camera sound.wav,train,
+Mechanical paper cutter.wav,test,
+Mechanics_Old_Clock_Wind_And Work.wav,test,
+Mechanics_Wind_and_Play.wav,train,
+Mensen op de achtergrond.001.wav,train,
+Menziken Sawmill.wav,val,train
+Metal Bearing rolling spinning Start to Stop continuous Slow down creaky 2.wav,train,
+Metal Bend.wav,train,
+Metal clatter drop.wav,val,
+Metal objects in bowl.wav,val,
+Metal pipe hitting the ground.wav,test,
+"Metal pole, assembling, disassembling, metal pipe hits with ring.wav",train,
+"Metal pole, dropping, set down, metal ring.wav",train,
+Metal spoon on china plate.wav,train,
+MetalHitRattling.wav,train,
+Metal_Hit_01.wav,test,
+Metal_Workshop_2.wav,train,
+Metal_Workshop_3.wav,train,
+Metallic  Gate.wav,test,
+Metallic Lingo.wav,train,
+Metallic Strums.wav,train,
+Metra Train.wav,train,bell;car;train
+Microwave Door Open Close .wav,train,
+Microwave.wav,train,
+Mockingbird singing @ Alfama.wav,train,bird
+Money in the bag.wav,train,
+Montage Maschiene 03.wav,train,
+More Amphitheatre Birds. Wav.wav,val,bird;car
+More waves at Collingwood.wav,train,water
+Morgens 01.wav,train,bird
+Morgens 04.wav,train,bird
+Morning Birds 001.wav,test,bird
+Morning Ride 2.wav,val,motorcycle
+Morsecode - SOS MAYDAY - 988 Hz Tone.wav,test,
+Motor boat.wav,val,
+Motorbike.wav,train,car
+Motorcycle 1.wav,train,motorcycle
+Movements in the Water.wav,train,water
+MrM_OldAutoFocus_Nikon2020.wav,train,
+Muddy_steps_bush_birds_singing.wav,test,bird;water
+Mug in sink.wav,test,water
+Mulholland Memorial Fountain Los Angeles.wav,test,water
+Munich Cathedral.wav,val,
+NIghttime Birdsong.wav,train,bird
+NY subway.wav,val,
+NYC Subway Train Approach Doors Announce Depart.wav,val,train
+Naoshima-squeeking.wav,test,
+Narrowboat - Output - Stereo Out.wav,train,
+Natural Ambience 01.wav,train,bird
+Neighbourhood evening ambience.wav,test,bird
+"Neighbours saturday moning street activity, GREENFIELD PLACE (Snippet).wav",train,car;door
+New Lift.wav,val,door
+Newark airport outside.wav,train,airplane
+Night Ambient.wav,val,bird
+Night Frogs.wav,val,
+Night Sounds in Orissa Village.wav,test,
+"Night Sounds, Summer Country.wav",train,bird
+Night in nature.wav,val,bird
+Nightingale.wav,test,bird
+Nightingale_near_street.wav,train,bird
+Noise Monster 7.wav,train,
+Noisy Hotel Bathroom Fan (starts + stops).wav,train,
+Noisy Max 5.wav,train,
+Nord_Odal_Nyhus_04_juni_2011_quiet_forest_birds_insects_distant_chainsaw_01.wav,train,bird
+Nord_Odal_Nyhus_04_juni_2011_quiet_forest_birds_insects_leaf_rustle_02.wav,train,bird
+Nord_Odal_Nyhus_04_juni_2011_quiet_forest_birds_insects_leaf_rustle_03.wav,val,bird;water
+Nordschleife_Vorkriegsrennwagen_1.wav,train,car
+OCELLS MIRADOR .wav,train,bird
+Ocean breeze - wind howling.wav,train,water
+"October night, cicadas, crickets, jet flyover.wav",train,airplane;bird
+Office Lift 2.wav,test,door
+OiseauNuit1.wav,test,bird
+Old Oak Common sidings.wav,train,car
+Old Phone_01.wav,train,bell;phone
+Old Shed Keys.wav,train,
+Old metal window open and close.wav,test,bird
+Old moped.wav,test,motorcycle
+OldCarHornsAndSirens.wav,train,car
+Olive Oil.wav,train,
+Ominous Ambience.wav,train,
+Omni_Ambiental_PublicKitchen.wav,train,
+Omsk_Victory_park_1.wav,test,
+Opening and Closing Bolt Door.wav,val,door
+Opening and closing DVD case.wav,train,
+Opening and closing curtain.wav,val,
+Oppedette cafe #1.wav,test,dog
+OrchestraTuning1.wav,train,
+OrchestraTuning2.wav,test,
+Organic sound.wav,val,
+OsFnHhVsDoors.wav,train,door
+Otari Walk.wav,train,
+Outdoors rumble.wav,train,
+Outside wind.wav,test,water
+Outside01.wav,train,bird;car
+Oven 01.wav,train,
+Oven Door.wav,train,door
+Oystercatchers and Chic.wav,train,bird
+PAPER_PULLED_FROM_PURSE.wav,train,
+PIT-ROIG 0.12-0.17.wav,test,bird
+PS3F_FOZ_Terminal_motor onibus_sabado_tarde.wav,train,
+PS3F_FOZ_centro_AvJK_Transito_Noite.wav,train,car
+PS3F_FOZ_centro_onibus AvJKchegando no Terminal_Dia.wav,train,
+Packaging Paper Pen Scribble.wav,train,
+Padlock.wav,test,
+Pag_Starigrad_crickets_birds_2.wav,test,bird;water
+PageFlip5.wav,train,
+Paging through book.wav,train,
+Pan Pot Wok Metal Glass Dish Lift Cupboard.wav,test,
+Paper Unfurl.wav,train,
+Paper shredder.wav,train,
+Paper_Parchment_Rustling.wav,test,
+Pardelas.wav,train,bird
+Paris to Germany Train Announcement.wav,test,train
+Park Szczubeka Ulica Powsinska.wav,train,bird;car
+"Parking Garage - Ambiance, Electrical Hum 1.wav",test,
+Pas sur le sol.wav,train,
+PassingCars.wav,train,car
+PassingCars02.wav,train,bird;car
+PassingMoped01.wav,test,car;motorcycle
+PauseConference_youngerPeople.wav,test,
+Pebbles_Scrape_Drag_Foot.wav,train,
+Peckham Rye afternoon.wav,train,car
+Pedestrian street cph.wav,train,
+Pegasus running.wav,train,
+Pencil 1.wav,train,
+Pencil Scratch 2.wav,train,
+Pensol - le Moulin cours d&#39;eau.wav,train,water
+People talking while waiting the bus.wav,val,
+People walking through forest.wav,train,
+Pet Store Ambience.wav,train,
+Pig - Multiple Snorts 6 (2 pigs) - 96kHz.wav,train,
+Pigeon Temple.wav,test,bird
+Plane flying above.wav,train,airplane;bird;car
+Plastic Drawer Open and Close.wav,train,
+Playground_Near_The_Street.wav,train,car
+Playing With Tin Foil.wav,train,
+Plaza_de_la_Revolucion_risa.wav,test,dog
+Pluja al 4L.wav,train,water
+Plusieurs_Chaises_Glissent.wav,train,
+Poppenweiler_Baechle mit Amsel 02_20100704.wav,train,bird;water
+Post vibrating (contact microphone).wav,train,
+Pouring Into Glass.wav,train,water
+Pouring water in and out of different containers.wav,train,water
+Prep Rally.wav,train,
+Printer Setting Up.wav,train,door
+Printing Press 4.wav,train,
+Public Waterfall.wav,train,water
+Pulley Sounds.wav,train,door
+Pushing a metal fence.wav,train,door
+Puzzle Pieces Foley Mvmt Wood Slide Up Down 01.wav,train,
+Pylone-dans-le-vent-Grenoble.wav,train,boat;car;water
+Quiet Mood.wav,train,
+Quill pen writing on hard paper various speed.wav,test,
+R05_0197.wav,train,car
+R05_0526.wav,train,
+R09_0005 bird ambience.wav,train,bird;car
+R09_0013 man singing outside mdo bolhao.wav,train,
+RAIN ON CONCRETE.wav,train,sink;water
+RBH_Household_Bathroom fan.wav,train,
+RBH_Household_shower 03.wav,val,sink;water
+RG Large Old Dog Snoring.wav,test,dog
+RG Railing Ring.wav,train,
+RKeaton_EMF366_12_Tearing Thick Paper.wav,test,
+RNC - St. Paul - 2008-09-02 (normalized).wav,train,
+ROLDAN_ANDRES_GEO_FONIA_AGUA_DUCHA.wav,test,water
+Radio Fuzz for Old Radio Broadcast FF233.wav,train,
+Radio Static 1 (wav).wav,train,
+RadioFan.wav,test,
+Rain - 1.wav,test,water
+Rain 04 091012.wav,train,
+Rain Aluminium Roof.wav,train,
+Rain Gutter Dripping.wav,train,water
+Rain Loop with Low-Cut Filter.wav,train,
+Rain On A Window.wav,train,
+"Rain On Town Square, South Germany.wav",train,
+Rain Thunder - Copy.wav,train,
+Rain WashingtonSt 1.wav,val,car;water
+Rain after Thunder from Shed 2013-07-25 1.wav,train,
+Rain after Thunder from Shed 2013-07-25 2.wav,train,water
+Rain and Storm.wav,test,
+Rain and Thunder.wav,train,
+Rain at the city window - 44.1kHz16Bit - XYStereo - TASCAM - DR40 - intMic - normalized - fade in and fade out.wav,train,car;water
+Rain drops on marquee.wav,val,
+Rain drops.wav,train,
+Rain falling on a metal roof - 96 kHz _ 24 Bit.wav,val,
+Rain falling sound.wav,train,
+Rain hitting leafs.wav,train,
+Rain hitting window.wav,train,
+Rain on Car Roof 2.wav,test,
+Rain on Window.wav,train,
+"Rain on awning, canopy.wav",train,
+Rain on open window.wav,train,
+Rain on street Leuvehaven 100609.wav,train,car;water
+Rain recording.wav,test,
+Rain with thunder in a city.wav,val,water
+RainGutter.wav,train,sink
+Rain_Falling_On_Umbrella.wav,train,
+Rain_inside_of_a_Car.wav,test,
+Rainforest Morning Chorus.wav,test,bird
+Rainstorm.wav,train,
+Rainy Day Sidewalking.wav,train,
+Random Tones (decreasing durations).wav,train,
+Rattly metal elevator [binaural recording].wav,train,
+Rave1.wav,test,keyboard
+Ravens.wav,train,bird
+Red Beach at night - RJ.wav,val,
+Relaxing stream underwater SHORT 141015_0442.wav,train,water
+Remix #3  of 30938__halleck__crash1-reverse.wav,train,
+Remix of 101674__Robinhood76__01906_aluminium_foil_&#39;space-alien radio-static remix&#39;.wav,train,
+Remix of 101980__pyr0x__growl_variants.wav,train,
+Remix of 104372__rutgermuller__Metal_Tube_Rolling_www.wav,val,bell
+Remote highway atmosphere.wav,train,bird;car
+RemoteControl.Antique.Zenith.wav,test,bell
+ResidentialFallNight_crickets.wav,train,bird
+RhythmicSC.wav,train,sink;water
+Rio Cadi.wav,train,water
+Rishikesh Aarati.wav,test,
+River Alde marsh.wav,train,bird
+River far 1.wav,train,bird;water
+RiverBargeJune22012.wav,train,bird
+Rock-various hits.wav,train,
+Rocks - hits.wav,test,
+Rolling Drawer.wav,train,
+Rolling Wind - looping.wav,train,
+Rome Inside The Metro.wav,train,
+Ronda - Fountain near the Town Hall (general) - Fuente cerca del Ayuntamiento (general).wav,val,
+Ronda - The Old Shrine - La antigua Ermita.wav,train,bird
+Room tone for quiet bathroom.wav,val,
+Room-tone rain-drips 1m 161015_1013.wav,test,
+Rope tied to boat in port.wav,train,
+Rosary.wav,train,
+RowanMagennis_160019_SD100_CrumplingTinFoil.wav,train,
+RowanMagennis_160019_SD100_PageTurning.wav,train,
+RowanMagennis_160019_SD100_RingingBell.wav,train,bell
+Rummaging through Items.wav,train,car
+Rumpling_Paper_01.wav,train,
+Run and Splash 03.wav,train,water
+Running Water in Sink.wav,train,sink;water
+Running on Wood.wav,train,
+Running.wav,val,farm_animal
+RunningWater_BathTub_01.wav,test,water
+Rushing_Water_No_Traffic.wav,train,
+Rushing_water+wind-Rec_Samsung_HMX-F80_Camcorder.wav,test,water
+Rusty Metal Creaking.wav,train,door
+Rusty old boat.wav,val,
+SCC CLAPTER 20101210.wav,test,
+SD trolley.wav,train,train;water
+SFX- Lavadora Vieja - Hector Bakero.wav,train,
+SFX_CHEERS-Bottle-CLANK_Beer-n-Wine.wav,train,
+SPilling Water.wav,val,
+SR001F.wav,train,
+STE-002-dishes_lisbon_restaurant.wav,val,
+STE-003_thunder_rain.wav,train,car
+STE-005.wav,train,boat
+STE-008.wav,test,train
+STE-011 broadway bridge traffic.wav,train,car
+STE-014-lisbonfountain01.wav,train,sink;water
+STE-017 traffic bus stop.wav,test,car
+STE-018_lisbonbirds.wav,train,bird
+STE-027FIRE.wav,val,
+STE-031 italian road.wav,val,car
+STE-041.wav,train,
+SYnth_NoisesAV.wav,train,
+SYnth_NoisesAX9.wav,train,
+Saas-Fee Village Atmosphere and Church 100611.wav,val,bird
+SamyeLing_Drain121102.wav,train,water
+SamyeLing_Pheasant121102.wav,train,bird
+San Francisco Traffic at Powell And O&#39;Farrell.wav,train,car;motorcycle
+San Simeon Beach at Midnight 1.wav,train,water
+Santa Motor.wav,train,
+Schnelllauferpresse 01.wav,train,
+Schnelllauferpresse 03.wav,train,
+Scottish Beach near Dunbar.wav,train,water
+Scratching or tearing.wav,test,
+Scribble_long_strokes.wav,train,
+Sea sound-3.wav,train,water
+SeaShell_02.wav,train,
+Seagulls 1.wav,train,bird
+Seashore Atmos LW2.wav,train,motorcycle;water
+Seawall.wav,train,sink;water
+Senseo_boil_norm.wav,val,water
+Serin.wav,train,airplane;bird
+Serving Water Quickly.wav,val,water
+Shaking Gate.wav,train,
+Shaking and dragging of jar with stones.wav,train,
+Shanghai Traffic Near Peoples Square.wav,train,car
+Sheep BAAAH.wav,train,bell;farm_animal
+Sheet metal shake and drag.wav,train,
+SheryT_mixdown.wav,val,sink
+Ship Fender.wav,test,
+Shipwreck underwater 01.wav,train,
+"Shopping Mall, ambience.wav",train,sink
+Short Hailstorm.wav,test,
+Show Opener - LiftOff.wav,train,
+Shower 2.wav,test,water
+Shower Driping Fast to Slow.wav,train,water
+Shower Running 01.wav,train,water
+Shower Running 02.wav,test,sink;water
+Shower and walk - front.wav,train,sink;water
+Shower and walk - rear.wav,train,door;water
+ShowerAndSoap.wav,train,door;toilet;water
+Signal of the police car.wav,train,
+Silencyo_CC_Field_Cicadas_French Children Playing_Wind_Dog_Distant Traffic.wav,val,bird
+Silencyo_CC_Wind Mistral_Medium_Dry Grass_Crickets_Distant traffic.wav,test,
+Silencyo_RAIN_NIGHT_Village_CloseUp_Drips_Gutter_MSd.wav,test,water
+SilverStarSearchAndRescue.wav,test,bird
+Singapore Street Scape.wav,train,car
+Singing Birds.wav,train,bird
+Single cricket chirping during a summer evening in the city (with traffic noise).wav,test,bird
+Sink and Water.wav,train,sink;water
+SinkWater.wav,val,sink;water
+Sink_Running.wav,test,sink;water
+Sink_Running2.wav,val,sink;water
+Sink_Running_Water.wav,train,
+Siren Milan.wav,test,car
+Sizzling Bacon.wav,test,sink;water
+Skwer Starszych Panow Piatek Popoudniu.wav,train,bird;car;dog
+Slider door.wav,train,door
+Slow Carillon - GoSoundtrack .wav,train,
+Slowly Walking Downhill on Dry Leaves.wav,train,bird
+Slushing in mouth.wav,test,water
+Small Boat Engine.wav,test,
+Small Creek.wav,train,water
+Small Falling Water Onto Stones.wav,test,water
+Small growling dog.wav,val,dog
+Small quiet street ambience.wav,train,bird;car
+Smashing guitars.wav,train,
+Snapping twig.wav,train,
+SnappingBamboo.wav,val,
+Snow effects.wav,train,
+So_little_time_so_many_frequencies.wav,test,
+Soap bottle squeeze.wav,train,
+Soft rain in Berlin with thunder in background.wav,train,
+Song Birds-Lighthouse Park-March.wav,val,bird
+SonicSnap_GPSUK_Cockerel.wav,test,bird
+Sound_FX_Ambient_Street_cars+passing_by.wav,test,car
+Sound_FX_Kitchen_Plates.wav,train,sink
+Sound_FX_Kitchen_wash dish.wav,test,
+Sound_FX_chaleira.wav,test,car
+Sound_Of_Sea_In_Harbour.wav,train,boat;water
+SpaceAmbient.wav,train,airplane
+Spaceship background ambience.wav,train,
+Spanish pinball machine in bar.wav,train,
+SparklingSound.wav,train,bird
+Splashing Water in Bathtube_1-2.wav,train,water
+Spring Birds Raw (New Jersey).wav,val,bird
+Spring Rain 1.wav,train,water
+Spring.wav,train,water
+SpringPeepersMarch2012.wav,val,bird
+Squeak Finger on Glass.wav,train,
+Squeaking Glass.wav,train,
+Squeaky Wood (Compilation).wav,val,
+St. Marks NWR Wind at the Marina.wav,val,bird;water
+Stairwell with echo Front.wav,train,
+Steady Rain.wav,train,water
+Steam 20.wav,val,
+Steaming milk on a consumer-grade latte maker.wav,train,
+Stepping in puddles w ambient rain.wav,train,water
+Steps Indoor medium soft Shoe Sole accompanying wooden Floor hollow Big Room 5mx10mx6m.wav,test,
+Steps Indoor medium soft Shoe Sole accompanying wooden Floor hollow Big Room 6mx15mx6m Part 2.wav,train,
+StepsOnGravel.wav,train,dog
+Still morning Collingwood beach.wav,test,water
+Storm sirens with dog bark at end 050627 24 bit.wav,test,dog
+Stove Top(Gas)_1-2.wav,train,
+Stovetop Range w. City Ambience_1-2.wav,test,
+Stream # 2.wav,test,water
+Stream 1 at Krka falls.wav,train,water
+Stream 7 at Krka falls.wav,train,water
+Stream Below Dam With Slate Bottom.wav,train,
+Stream Honiton.wav,train,bird;car
+Streaming.wav,train,water
+Streatham Railway Station and on a Train.wav,val,train
+Street Noise - Cars - Ball Bouncing indistinct voices.wav,test,car
+Street Seller in Mexico City. Tights for girls.wav,train,
+Street cleaning.wav,train,car
+Street market.wav,test,
+Street_Sounds_Night.wav,train,car
+Strimmers And Chainsaw 1.wav,train,
+Strong Wind through leaves.wav,train,
+Strong wind in trees.wav,val,water
+Study light riffles.wav,train,
+Subping03.wav,test,
+SuburbRain_Indoor.wav,train,car
+Suburban Ambience_1-2.wav,train,bird;car
+Suburban Summer Nights.wav,train,bird
+Suburban thunder 01 130620_00.wav,train,car
+Subway-Moscow-013.wav,test,
+Subway_departure_from_station.wav,val,car
+Sukhapha anchor chain.wav,val,door
+Summer Ambiance .wav,train,bird
+Summer waves at Charmouth beach in Dorset.wav,train,water
+SummerFieldBirdSingingMay23rd2015.wav,train,bird
+SummerSwellingInsectsFerneCliff.wav,train,
+Sundsvall Harbour.wav,train,bird
+Sunny Afternoon Suburb Ambiance .wav,train,
+SwampFrogsAndGeese.wav,train,bird
+SwansFlyBy.wav,train,bird;water
+Swifts.wav,train,bird
+"Swings in Mauerpark, Berlin.wav",test,bird
+Sword clanks 3.wav,test,
+Synthetic Rain Noise.wav,train,
+T12_Huber_Walking on Gravel.wav,train,
+T24_home_dishwasher_cycle change.wav,val,car;water
+THE_RATT12_1.wav,test,
+THE_RATT23_1.wav,test,
+TIKTOK_1.wav,test,
+TOILET FLUSH 2.wav,train,toilet
+TOILET FLUSH AND REFILLING ECHO LOW PITCH.wav,train,toilet;water
+TOWN_CAR_START.wav,train,car
+TRAN_Plane_PropSpin_01.wav,train,airplane
+Taking the car out of the garage.wav,test,car
+Tall Wine glass hits.wav,test,bell
+Tallarol capnegre.wav,train,water
+Teddington weir.wav,train,water
+Teluk Nipah 01.wav,val,water
+Thainst12_AuctionPoultry.wav,train,bird
+The Big Circle.wav,train,
+The dishwasher.wav,train,
+Theater Chatter.wav,test,
+Thick liquid bubble 2.wav,train,water
+Thorndale train stop underneath.wav,train,train
+Thunder - 1.wav,train,
+Thunder - Guangzhou - China - Quiet.wav,train,
+Thunder 03.wav,test,
+Thunder Outside.wav,val,
+Thunder Rain Cars Driving By.wav,test,
+Thunder Sirens Wind and Rain.wav,train,
+Thunder Storm Daytona 3.wav,val,water
+Thunder.wav,train,
+Thunder_01.wav,test,
+Thunder_birds_rain.wav,train,bird
+Thunderclap.wav,train,
+Tibetan Bells 192kHz Original.wav,val,bell
+TidalBarrage.wav,train,train
+Tiergarten birds early morning.wav,test,bird
+Tiny bells.wav,train,water
+Tires car without an engine.wav,train,
+Toilet Flushaf.wav,train,toilet;water
+Toilet Shuffling.wav,test,toilet
+Toilet paper (Roll off and tear).wav,train,
+Tools .wav,val,
+Tools Ratchet.wav,train,
+Tortured Apple 01.wav,train,
+Tortured Apple 03.wav,train,
+Toy Car.wav,train,
+Tractor And Topper.wav,train,
+Traffic 1 Bikes &amp; cars.wav,train,bird
+Traffic Ambient.wav,train,motorcycle
+Traffic Light.wav,val,
+Traffic in Rue Blanche - Paris - France.wav,train,car;motorcycle
+Traffic on a Busy Street.wav,train,car
+Train Horn.wav,train,train
+Train Pass Koln.wav,test,airplane
+Train Passby Right to Left with Horn Short 02.wav,train,train
+Train Station Loudspeakers.wav,train,train
+Train and dog.wav,train,bicycle;bird;dog
+Train leaving the station.wav,train,train
+Train left to right.wav,train,train
+Train sound.wav,test,train
+TrainAmbience(Mix).wav,train,train
+Train_LightRail_By_T0147.wav,train,bell;train
+Train_slow_on_cl_yard.wav,train,train
+TrashCompactor.wav,train,
+Tree Bark Cracks.wav,test,
+Tree Rustle 4.wav,train,
+TreinBar.wav,train,
+Trevi noon.wav,train,
+Triumph start and idle.wav,train,motorcycle
+Trompetistas.wav,test,dog
+Truck Brakes.wav,train,
+Truck starts and stops_edit.wav,val,car;door
+Tsaritsyno-Park. Spring.wav,train,bird;car
+Tub Draining.wav,test,water
+Tube - 1 stop to brixton.wav,test,train
+Tui Birdsong New Zealand.wav,train,bird
+Tunnel Creek.wav,test,water
+Turning Book Pages.wav,train,
+Turning Pages.wav,train,
+Turning on Shower 2_1-2.wav,train,sink;water
+Typing 5 lines.wav,test,bell
+Ubud Crickets.wav,train,bird
+"Uh, Hi, Mom. I Crashed the Car.wav",train,
+Underwater Noise restless 01 140704_0285.wav,train,water
+Underwater_rumble_CsG.wav,test,
+UnionStation06OutBack_BusyOutside.wav,val,car;train
+Unseathing &amp; Wobble.wav,train,
+Untitled-13.wav,train,
+Uppsala Streetbusker accordion 1.wav,val,
+UrbanHerringGulls.wav,test,bird
+"VCR,rewind,opendoor.wav",train,
+VNP_thurston_02.wav,train,bird;water
+VULCANIZED_SOLE_FOOTSTEPS_MANOLIOM.wav,train,
+Vartiosaari_woodland.wav,train,bird
+Very low rumble.wav,train,airplane
+Vestibule in the automotive factory.wav,train,
+Village Morning Atmos.wav,train,bird;dog
+Village road.wav,train,car;dog
+Vocoded death threat.wav,train,car
+"Vomit, puking spilling water onto grass splat.wav",val,water
+"WASHING,machine.wav",train,
+WATER DRIP ECHO LOW PITCH COMPRESSED.wav,val,water
+WM_switch_fill_to_wash_cycle_24_96_mono.wav,test,water
+WOOD CHOPPING_ Chopping hard wood with metal Axe (SFX).wav,test,
+WOOD_CREAK.wav,test,
+Waiting at a Montreal Subway Station.wav,test,car
+Walking On Dry Leaves Normalised.wav,val,
+Walking On Snow.wav,train,
+Walking across carpeted floor with slippers.wav,val,
+Walking along Highway.wav,train,car
+Walking at Forest.wav,train,
+Walking in Circles around fountain.wav,train,water
+Walking in Grass Past Cyclist in Evening.wav,train,bicycle
+Walking in Grass in Evening with Loud Bird.wav,val,bird
+Walking in the snow.wav,train,
+Walking on dry grass.wav,val,
+Walking on pebble beach.wav,val,car
+Walking on snow frozen to ice.wav,train,
+Walking shingle beach.wav,train,
+Walking.wav,val,
+WalkingGravelTrailAugust2015.wav,test,bird
+WalkingInSnowCrunchingIce.wav,test,
+Walking_on_tarmac.wav,val,bird
+Walking_up_the_hill.wav,train,
+Wall Clock Ticking.wav,train,
+"Walla chatter, adults and children in auditorium.wav",val,
+WasherEndofRestCycleStartFill-WashCycle.wav,test,
+WasherEndofSpinCycleStartFillCycle.wav,train,
+WasherSpinCycle.wav,val,
+WasherSpinCycleWindDown4BeepEndSignal.wav,train,airplane
+Washing Hands.wav,train,
+Washing Machine Spins.wav,val,
+Washing Machine Water Filling Up.wav,train,sink;water
+Water - Stones.wav,train,water
+Water Boiling in Small Pot_1-2.wav,train,water
+Water Boils.wav,train,water
+Water Driping 7.wav,test,toilet;water
+Water Faucet HQ Stereo.wav,test,sink;water
+Water Pour.wav,train,water
+Water Splash 01.wav,train,water
+Water Streaming #5.wav,train,water
+Water drip and fan ambience.wav,train,toilet;water
+Water drops.wav,train,sink;water
+Water in a canal.wav,test,water
+WaterBottle.wav,test,
+WaterFall2.wav,train,water
+WaterOnMetal.wav,test,water
+WaterSounds.wav,train,water
+Water_Drops_Falling.wav,val,sink;water
+Water_Running_Down_Drain.wav,train,sink;water
+Waterfall close.wav,val,
+Waterfalls_00216.wav,test,water
+Waterfalls_00217.wav,train,
+Watering Can.wav,test,sink;water
+Watervogels en riet Lichterveldestraat (HiPass).wav,test,bird
+Waves-Medium-Germany-Northsee-Langeoog.wav,train,car
+WavesOnTheShore.wav,val,water
+WeddingClap.wav,test,
+Week Two Task.wav,train,car;train
+"Weight machine, gas resistance.wav",train,
+Westland Petrels land in their colony at dawn.wav,test,
+Wet Footstpes Sidewalk . Metro Pass in Distance.wav,test,
+Wet_Soggy_Squishy_Footsteps.wav,test,
+Whalesong.wav,val,
+Whelen Yelp.wav,train,car
+Whispering Trees.wav,train,bird
+Whistling antarctic blizzard.wav,train,door
+White River birds 2.wav,train,bird
+Wind Noise Backyard.wav,val,car;door
+"Wind in a field recorded close to the ground in New Mexico, USA.wav",train,
+Wind moaning through gap in door and house noises.wav,val,
+Wind moderate strong JPN.wav,train,
+"Wind, Soft. Crickets.wav",train,
+Wind-sea 03-091007.wav,train,water
+Wind-up Crank.wav,test,
+Wind-up Toy Motorbike SFX.wav,test,car
+WindChin-cut.wav,train,bell
+WindInPylons.wav,test,
+Wind_Whistling_Dorm_Window.wav,test,
+Windstorm.wav,train,
+Windy_Night_01.wav,train,
+WinterWren1.wav,train,bird
+Wipers .wav,test,train
+Wisper1.wav,test,
+Wood Floor.wav,train,
+Wood Steps.wav,train,
+Wood chopping ambience.wav,train,
+Wood_Creak_02.wav,train,door
+Writing with Pen.wav,val,
+YANN SDB SARAH.wav,train,water
+ZOOM0001.wav,train,
+Zoo2-20130725.wav,train,bird
+_01storm - orage.wav,train,
+_Stream 3 at Krka falls.wav,train,water
+_Stream 4 at Krka falls.wav,train,water
+a boy and 2 pigs.wav,val,
+a flag is waving at the pole.wav,train,
+"a gentle breeze, wind 2.wav",train,car
+"a gentle breeze, wind 4.wav",test,water
+a walk throught the woods 75bom.wav,train,
+abandoned-ballroom-big-metal.wav,test,
+abandoned-ballroom-radiators.wav,test,
+adw018raw.wav,test,bell
+affected_population.wav,train,
+aftertherain.wav,test,bird;car
+air bubbles on the surface of the water.wav,test,sink;water
+air show flyby 2007-08-18.wav,train,airplane
+airplane01.wav,train,airplane
+airport_ambiance_01.wav,train,airplane
+alarm_clock_ringing_01.wav,test,bell
+alien glass birds.wav,train,bird
+am band static.wav,train,
+ambience car.wav,test,car
+ambience winter fountain birds .wav,test,water
+ambient 2.wav,train,
+ambient text.wav,test,
+ambient wind.wav,train,
+amolador_pan_pipe.wav,train,car;dog
+animals-pig-hens-Blaafarveverket-090721.wav,train,
+anykeystudio_apocalypse.wav,test,
+around the yellow Ferrari pt. 1.wav,train,
+arriving_montpellier_by_train.wav,train,
+at the edge of the forest.wav,test,
+atmo_kenting_national_park.wav,test,bird;car
+audience final applause 01.wav,val,
+august_rain-007.wav,train,
+austin_ambience02.wav,train,bird;water
+auto-rickshaw-trip.wav,val,car
+auto5.wav,train,car
+autospasandociudadnoche1.wav,test,car
+babbling brook 2.wav,val,water
+back yard ambience loop 11-06-14.wav,train,car
+"background of the side streets of Rhodes, scooter, tourists French and American, grinder.wav",val,bicycle;motorcycle
+background2(bar or pub).wav,train,
+bagpipe_on_street_BA.wav,test,
+bamboo_wind_chimes_1.wav,train,bell
+bands_and_motorbike.wav,test,car
+bandung-taxiradio-1.wav,val,car;phone
+bangalore_zug_steht.wav,train,
+banging_metal_cabinet.wav,train,
+bar crowd.wav,test,
+barrelhits.wav,train,
+basement-stairs.wav,test,
+bathroom drain 1.wav,test,water
+bathroomSink2.wav,train,sink;water
+bathtub drain.wav,val,sink;water
+bebops_water1.wav,test,water
+before-after remix of 147507__timmy-h123__sword-draw-02-.wav,train,
+bell_church.wav,train,bell
+belladonna.wav,train,bell
+bellaromani.wav,val,bell
+bierfest_atmosphere.wav,test,
+big pit winder.wav,train,
+bird in the Hague at dawn 5.wav,val,bird;car
+bird-twitter-car.wav,train,bird;car
+bird.wav,train,
+birds at dawn of spring.wav,train,bird
+birds chirping 03 short.wav,test,bird
+birds forest.wav,train,bird;car
+birds-Udaipur-Saheliyon-Ki-Bari.wav,train,bird
+birds-vendicari.wav,train,bird
+birds_in_moms_garden.wav,train,bird;farm_animal
+birds_late_morning.wav,val,bird
+birds_long.wav,train,bird
+birds_oldmen_cafe.wav,train,bird;car
+birds_serres_Auteuil.wav,train,bird
+birds_stereo.wav,train,bird
+birdy.wav,val,bird;car
+birmingham-aston-canal-extractor-fan-background.wav,train,
+"bistro, ambient noise, talking.wav",train,
+bm_drip.wav,train,sink;water
+bm_lampshade.wav,train,bell
+bombolles.wav,test,water
+book handling.wav,train,
+book_light_noise.wav,train,
+bowling_basin_2.wav,train,car
+box.wav,val,
+box_open_hit.wav,test,
+branch and wind in wood 1.wav,test,car
+breakfast ambience.wav,test,
+breaking_small_window.wav,train,
+bridge demolition pounding.wav,val,
+bridge.wav,train,bicycle;bird
+broken comms2.wav,test,
+bubbles 2 tall glass.wav,train,water
+button_drop.wav,train,
+buzzing bee 3 multi.wav,train,bird
+buzzing stinging.wav,train,car
+by a busy road background.wav,train,car
+cacerolada_barcelona.wav,train,bell;farm_animal
+cafecarusel_fan_hizz_EQ2.wav,test,
+campanas.wav,test,bell
+cannons from Kronborg castle.wav,train,
+car acceleration sequence.wav,val,car
+car alarm 130603.wav,test,car
+car dragging limb.wav,train,
+"car interior, start and depart.wav",train,car
+car-radio-am-noise2.wav,val,car
+carkeys.wav,test,car
+carnival_parade_cologne_1.wav,val,
+carpet_on_carpet.wav,val,
+cars_pass_01_070812.wav,train,bird;car
+casino_ambiance_03.wav,train,
+cat hiss yowl.wav,train,cat
+cat_drinking.wav,train,cat;water
+cat_purr_1.wav,val,cat
+cats how.wav,train,cat;door
+cf_AT_ESCH_SchlafzMittagNorm_WIND.wav,train,bell
+channel 2 now concludes its broadcast day.wav,val,
+charles shurz park.wav,train,car
+chemical_wood.wav,train,
+chicken.wav,train,bird
+chicken_freesound.wav,train,bird
+chinesealarmclock.wav,train,
+chrrrckkkcc.wav,test,
+church-eglise #1.wav,train,
+circadas-near-casino.wav,train,bird
+circuitbend03.wav,test,
+circulation.wav,train,car
+city pouring rain.wav,train,water
+civenna bell.wav,train,bell
+clanking lid.wav,val,
+clinking_tiles_01.wav,train,
+clock_raw.wav,val,
+coast wave kids far 160710_0914.wav,train,car
+"coastal road on the beach, scooter, motorcycle, car.wav",test,car
+coffe_machine.wav,train,
+coffee can.wav,test,
+compressed-waist-rubbish-container.wav,train,door
+construction equipment tracked.wav,train,
+construction_rubber_mallet_01.wav,train,
+contact_floor_lamp.wav,train,
+container port 01.wav,train,bird;car
+conversation.wav,train,
+cookieSheetWiping.wav,test,
+cooking pasta.wav,train,
+cooking_onions_in_oil_ambience.wav,train,
+corneille_city01.wav,val,bird
+cornflake.wav,train,
+country-ambiance-01.wav,test,dog
+cow bells.wav,train,bell;bird
+cowshed.wav,test,farm_animal
+crackling-rain-fire.wav,train,
+creaking dishwasher_2.wav,train,door
+creaking train.wav,train,bell;train
+creaky.wav,val,
+creeeeek-GAIN_01.wav,val,
+cricket chirp.wav,test,bird
+crickets Isolated songs 130322_00.wav,train,bird
+crickets and blimp.wav,train,
+crickets and owls.wav,test,bird;dog
+crickets in the woods.wav,train,bird
+crossing the river.wav,train,
+crow_magpie_ambience_1.wav,train,bird
+crowd booing.wav,val,
+crowd2.wav,train,
+crowdfree.wav,test,car
+crunchy_steps.wav,train,
+crushed_then_cubed.wav,train,
+cup.wav,train,
+cupboard door squeaks.wav,test,door
+d0_drips_03.wav,train,sink;water
+d0_drips_04.wav,test,water
+delphis AMBIENT CAR edit.wav,train,car
+diesel_train_comes.wav,val,train
+dish drumroll metal spoons.wav,train,
+"dish washing, distance, ambience .wav",train,
+dishes rattle.wav,train,
+divide lake.wav,test,bird;water
+door-knock-open-close-wooden_close.wav,train,door
+door.of.bar.raining2.wav,test,
+doorbell old.wav,train,bell
+down stairs running 1.wav,train,
+down stars running 3.wav,test,
+dragged-glass-object.wav,test,
+drain the water.wav,train,sink;water
+draining board metal drip on metal.wav,test,water
+drip rhythm1.wav,test,sink;water
+dripping taps.wav,train,car;water
+dripping.wav,test,sink
+drive by moped.wav,train,car;motorcycle
+driveaway.wav,train,car
+driving on Mcgalliard.wav,train,car
+driving_buying_beer_on_sunday.wav,val,car;phone
+drop.wav,train,sink;water
+drunk_teenagers_1.wav,test,
+dryaubergines01.wav,train,
+dull metal.wav,train,
+earth_movement.wav,test,
+easter morning birdsong.wav,train,bird
+eating_cabbage.wav,train,
+egg beater.wav,train,
+el sonido del arbol y la tierra yerlin .wav,train,
+electric-screwdriver.wav,val,
+elevator going up open closed door 20161025.wav,val,
+elevator sequence ambience door opens closes descends door opens.wav,train,door
+elicottero.wav,train,
+elk car.wav,val,car
+engine start BMW 320 VG91.wav,train,bell
+engine_vibrations_of_ferry_1.wav,val,boat
+enginetuning1.wav,train,motorcycle
+eraser.wav,val,
+espresso-maschine.wav,val,
+evening_rain.wav,train,dog
+fallingrice2.wav,test,
+fan_2_300513.wav,test,
+faucet3.wav,test,
+fdv_machine_a_ecrire.wav,train,bell;keyboard
+fdv_orage_26082011.wav,test,
+file0699_4_birdsong.wav,train,bird
+fireTruckFar NL 140109_00.wav,test,car
+fire_engine_patrolling.wav,train,bell;car;water
+fireworks1.wav,val,
+folding and crumpling paper.wav,test,
+foley footsteps - raw.wav,test,
+food_prep_1_cw.wav,test,
+foot_steps_snow_02.wav,train,
+footstep on wood foley.wav,train,
+"footsteps (snow, sand)_01.wav",train,
+footsteps 3.wav,train,
+footsteps on beach.wav,test,car
+footsteps woodland.wav,train,
+footsteps_snow_mono_44_16.wav,train,
+forest.wav,test,
+forest04.wav,train,bird
+forest_ambiance_chepachet_spring_night_2.wav,train,bird
+forest_ambience_chepachet_spring_1.wav,test,bird;car
+foret.au.matin.wav,train,bird
+fountain in store 001.wav,val,water
+fountain.wav,test,water
+fountains-Udaipur-Saheliyon-Ki-Bari-4.wav,test,
+freezer hum.wav,train,
+fresound sample 2.wav,test,
+froggies.wav,train,
+fs_brokenMixer302-2.wav,train,water
+fulles_arroseguentse.wav,train,
+futuristic_1-2.wav,test,
+gargnano-sounds.wav,test,bird;car
+gas cooker.wav,train,
+gasBubblesNoise.wav,val,bird
+gasp after a run.wav,train,
+gentle village sounds ed 1f.wav,train,bird
+glas-bubbels-def01.wav,val,
+glass (1).wav,train,
+glass (2).wav,val,
+glass d.wav,val,
+graffiti artist spraying NL 130611_02.wav,test,
+granny glissando.wav,train,
+granularm.wav,train,
+greece_melanes_cofee_1.wav,val,bird;car
+greece_naxos_cicadas_3.wav,train,bird
+greece_naxos_cicadas_4.wav,val,
+greece_naxos_white_noise_3.wav,train,dog
+grifo goteando.wav,train,sink;water
+gym machine.wav,val,
+h907 boules pologna clap f.wav,test,
+hamlet Haanwijk autumn NL 03 151003_0804 ST.wav,test,bird
+harbour scene 1.wav,train,boat
+heating_far away.wav,val,bird;water
+heavy industrial door opens 110419_01.wav,train,bird
+heavy old keys working on door lock.wav,train,door
+helicopter.L.wav,train,
+helicopter.wav,val,airplane
+hereg_hungary__grain_field_1_20080712.wav,train,bird;car;door
+hereg_hungary__grain_field_3_20080712.wav,train,bird
+hisscrackle.wav,train,
+hissy fizz.wav,test,
+honeyimhome.wav,train,car
+hort.wav,train,
+hostpital-automatic-bed.wav,val,door
+hugeSlidingDoorSlamSM57.wav,train,door
+ice rattle.wav,train,water
+icy_road.wav,train,car
+ieai.wav,test,water
+imm110 assignment 4a.wav,train,bird;train
+immersion in a bath and getting out of the bath.wav,train,water
+in Park.wav,train,
+in_cafe_4.wav,train,sink
+in_the_train_to_montpellier.wav,train,
+incheon_4am.wav,val,car
+indoors dorm dormitory ambient room tone distant traffic in street.wav,val,
+indoors dorm dormitory ambient room tone open window distant traffic in street.wav,val,car
+indoors house ambient more silent room tone.wav,train,
+indoors house ambient room tone distant neighbours 1.wav,test,car;door
+indoors house dorm dormitory ambient room tone distant motor.wav,val,
+inside a japanese bus.wav,train,car
+interference from wireless mouse on am radio.wav,val,
+invexdpo.wav,val,
+it_has_just_begun.wav,train,
+january birds yorkshire.wav,train,bird
+je_campuswalk.wav,test,phone
+je_creakydoor.wav,train,door
+jf Ingenioius Experiment.wav,train,
+julies media.wav,val,
+junction_night_traffic.wav,train,car
+just birds.wav,train,bird;car
+kettle boiling on gas stove.wav,train,water
+kettle-watergong4.wav,train,sink;water
+keurig-coffe-maker.wav,train,
+keurigcoffee.wav,train,water
+kijjaz - Swimming Pool Pump 03.wav,train,
+kikkers.wav,train,
+kipgeluid.wav,train,bird
+kitchen metal.wav,train,bell
+kitchen.wav,test,
+kitchensinkturningonandoff.wav,train,sink;water
+knife-sword sounds.wav,train,bell
+knock on wood.wav,train,door
+knocking on a window or glass.wav,test,door
+knocking_hammering.wav,train,
+kricket 1.wav,train,bird;car
+lackey070329_11_52_am_jackhammer.wav,train,
+latenighttraffic.wav,train,car
+laundry.machine.wav,val,
+leaky_kitchen_tap_squealing.wav,test,
+lets_go_to_see_it.wav,train,car
+light suburban ambiance.wav,test,bird;car
+little creek in the woods.wav,train,water
+little_brass_bell.wav,train,bell
+living room tone  ambient distant noises neighbours.wav,val,
+london-st-james-park-feeding-the-birds.wav,val,bird
+loud street.wav,train,car
+lounge bar.wav,train,
+luffy_earth5.wav,test,
+luffy_wind5.wav,test,
+lungs.wav,train,
+lxxxxtvc.wav,train,
+mab-kite-spool-20080727.wav,test,water
+machine1.wav,val,car
+magazinedrop.wav,train,
+mansteps.wav,train,
+marche1.wav,train,bird
+marissa sound 2.wav,train,bell
+marker-pen-paper.wav,train,
+market.wav,test,
+market2.wav,train,
+market3.wav,train,
+maryam sounds 5.wav,test,
+massive murmur in cathedral.wav,train,
+md10trk3.wav,train,
+md1trk1.wav,train,phone
+md1trk10.wav,train,
+md1trk11.wav,val,
+md1trk33-34.wav,test,door
+md1trk38.wav,train,
+md3trk2.wav,test,
+md4trk10.wav,test,bell
+md4trk7.wav,train,
+md9trk4.wav,train,train
+meadow brook bees.wav,test,water
+mechanical.wav,test,
+medical car horn EGYPT Alexandria.wav,val,car
+mediterranean_sea_porticcio.wav,test,water
+medium clap.wav,train,
+mercury topaz starting.wav,test,car;door
+metal clink.wav,train,
+metal door creaking loud2 (borQue).wav,train,door
+metal plate striking wall.wav,test,bird
+metal rain.wav,val,
+metal-bell-percussion.wav,val,bell
+metal_bowls_altered.wav,val,
+metro underground ambient noisy transport catalan barcelona minimal tickling glitch.wav,train,
+microphonecontact_stereo.wav,test,
+microwave.oven.wav,train,
+microwave_sounds.wav,train,door
+mijo + folk och skotrar 1.wav,train,bird
+morning breeze and birds.wav,test,bird
+morning in the countryside.wav,val,bird
+mosquito.wav,train,
+moucho-I.wav,train,bird
+moving flipcharts after the meeting.wav,test,
+moving glass pieces.wav,test,
+mower.wav,train,
+my kitchen sink talks to me.wav,train,water
+nature-waterfall-Blaafarveverket-090721.wav,train,water
+natureatmosphere.wav,test,bird;car
+neumatico.wav,test,
+night ambient crickets bugs white noise.wav,test,bird
+night in the countryside.wav,val,bird;dog
+nightinggale2.wav,val,
+nnus_forklift_driveby.wav,train,train
+noise interference.wav,train,
+noisy street.wav,train,
+nxSample010.wav,test,toilet;water
+nxSample018.wav,train,car
+obresAranyo_trepant2.wav,test,
+ocean_cape.wav,train,water
+officeWaterPumpShort1.wav,train,water
+old harbour ambiance NL 150920_0781.wav,train,bell;bird;train
+old tractor passing Hatz.wav,train,car
+open and close pen.wav,val,
+open and close umbrella.wav,train,
+ortam.wav,test,
+outdoor ambience city union square park voices footsteps distant traffic.wav,train,bird;car
+outdoors ambient  village bird distant neighbours children car.wav,val,bird
+outdoors ambient distant bird.wav,train,bird;car
+outdoors ambient distant village 3.wav,test,car
+outdoors ambient distant village.wav,train,bird;car;dog
+outdoors ambient windy wind leaves rustle hum.wav,val,sink
+outdoors ambient windy wind leaves rustle near airport plane hum.wav,train,bird;water
+outdoors ambient windy wind leaves rustle.wav,train,
+outdoors forest footsteps running jogging rustle.wav,train,
+pages turning.wav,train,
+paper01.wav,test,
+paper_bag.wav,val,
+paper_cut.wav,test,
+parkfree.wav,train,
+passenger train bells.wav,train,bell;train
+pc_mouse.wav,val,
+peanutFarmDawnShort.wav,val,bird
+pencil on paper.wav,val,
+pill bottle 4.wav,train,
+plasglass.wav,train,
+plastic bag rustle.wav,train,
+plastic-straw-whistles.wav,test,
+police_car_siren-esp.wav,test,
+polyester and knife .wav,train,
+porto_morning_tropical_birds_market_20.wav,test,bird
+pr#6F9A9E.wav,test,
+printer.wav,train,
+progetto_sound_design_prova1.wav,train,
+promenade_Lanzarote_kids_people_talking_bicycles_AMB_EXT.wav,train,bicycle
+propplaneflyover.wav,train,airplane
+public.wav,test,
+quacking-squirt-bottle.wav,train,
+quedlinburg castle.wav,val,
+quick walk.wav,test,
+radio static 3.wav,train,
+radio tuning 2.wav,test,
+radio_static.wav,test,
+rain in tent.wav,test,
+rain water drops on metal roof.wav,train,door
+rain.gutter.wav,train,water
+rain.thunder.crickets-01.wav,train,bird
+rain2.wav,test,
+rain_driveway_tunnel_drip_02.wav,train,water
+rain_medium_thunders.wav,val,
+rain_near_city_far.wav,train,
+rain_near_smooth.wav,test,
+rain_on_a_roof_01.wav,val,
+rain_on_tin_roof.wav,test,
+rain_session_thunder2_2006.wav,train,
+raindrops_metalcover.wav,train,
+raininwoods.wav,train,
+rainy stream 22 sec.wav,test,sink;water
+rattledoor.wav,train,
+releasing_water_into_sink_and_draining.wav,train,sink;water
+remix of 130879__frederic-font__05-hang-song-1.wav,test,
+resonant_sewer.wav,train,sink;water
+restaurant wood floor.wav,test,
+rhythm of the falling drops.wav,test,
+rim of woods farmland people far NL 01 151003_0804 ST.wav,train,bird
+river + waterfall 2 .wav,test,water
+river_mouth1.wav,test,water
+river_mouth3.wav,test,water
+robin_3.wav,train,bird
+rollingthunder01.wav,train,
+room-tone theater with silent woman 130525_07.wav,test,
+rotatingdome.wav,val,train
+ruffle.wav,train,
+safe.wav,train,door
+salle.spectacle.remplie.wav,train,
+sants_train.wav,train,car
+sawing asphalt.wav,train,
+scraping seeds from a squash.wav,train,
+screen-door-slam.wav,val,
+seagulls.wav,train,bird
+second_floor_lav.wav,val,
+shaking and opening a water bottle.wav,train,
+shopping-cart-rattle.wav,train,car;dog
+shoreline_waves_seagulls.wav,train,bird;water
+shower running.wav,train,water
+shufflingdirt.L.wav,train,car
+sink3.wav,train,sink;water
+siren.wav,train,bird
+sizzle 4.wav,val,
+sizzling oil.wav,val,
+slam.wav,val,
+slupia river.wav,test,water
+small dog leaves.wav,val,dog
+small town.wav,test,car
+smallgrocery.wav,train,
+smoking in car.wav,train,
+snowSteps.wav,train,
+soda in ice.wav,train,
+sogukortam.wav,train,airplane;car
+souffle_me_tallique.wav,train,
+sparrows.wav,val,bird
+spring morning birds oiseaux reveil printemps #1.wav,test,bird
+spring rain in the woods.wav,test,bird
+"spring, road.wav",test,water
+squeaking wooden floor.wav,test,
+squeaky metal swing.wav,test,door
+squeeks raw.wav,train,
+static 770 kHz cycle zap.wav,train,
+stclaude.wav,val,bell;door
+steam engine at museum.wav,test,
+steam radiator.wav,train,toilet;water
+steam train from 1912 locomotive.wav,val,train
+steaming_water_ambience.wav,train,water
+steel water.wav,train,bell
+steps through the forest - birds sing.wav,train,bird
+steps_snow.wav,test,
+stone_well.wav,val,bird
+stonemachine.wav,train,motorcycle
+strange_parrot.wav,train,bird
+stream 1.wav,train,water
+stream5.wav,train,water
+stream_small.wav,train,water
+street steps child car.wav,val,
+street works_pressure_low rumble.wav,test,
+street_ambience_day.wav,val,
+sultanahmet square.wav,train,
+sw_PoultryBarn_cs8049.wav,train,bird
+"swimming pool, night, street in background.wav",train,
+swings.wav,train,
+t34t trafik[1].wav,val,bell;bicycle;car
+tadpolesound.wav,train,bird;water
+tennis ball.wav,train,
+tentrain.wav,test,
+tg_on windshield from inside car.wav,train,car
+thaitrain.wav,train,
+the sound of a forest after rain _ drops falling on ferns rear.wav,train,bird
+the swarm v31m3.wav,test,bird
+threejackhammers.wav,train,
+thunder-distant-20120709-s3.wav,test,
+thunder04.wav,train,
+thunderstorm_1.wav,train,
+thunderstorm_2.wav,test,
+tiny raindrops under an umbrella.wav,train,bird
+tornado day 1.wav,test,
+"traffic medium throaty cars trucks mopeds Havana, Cuba 2008.wav",train,car
+"traffic medium throaty downtown and people from balcony Havana, Cuba 2008.wav",train,car
+traffic stereo.wav,val,car
+traffic_light_night.wav,train,car
+trafficrain.wav,val,car
+trail_footsteps_1_0725_102951.wav,test,
+trail_footsteps_2_0725_102951.wav,train,
+train accelerating on trestle.wav,train,train
+"train at crossing, camden arkansas.wav",train,train
+train boat.wav,train,
+train in the field.wav,train,bird;train;water
+train screech.wav,test,
+train.wav,val,train
+train_leaving_oloron_sainte_marie.wav,train,train
+trains.wav,train,car
+tram_bell_ride_door.wav,train,train
+tram_enoshima.wav,train,train
+tram_prague_2stops_veryfewpeople_AMB_INT.wav,val,bell;train
+tramway_gnashing.wav,train,train
+treefrogs.wav,test,
+trenecito_maqueta.wav,train,
+trump.wav,test,
+trumpet.wav,train,
+tua-mirandela_train_arrival_march2007.wav,test,bird;dog;train
+turning pages book slow quickly.wav,test,
+turtledove sounds.wav,train,bird
+two noise generators 02.wav,train,
+uguisbari.wav,train,bird
+under flyover_300513.wav,train,bird
+underWater001.wav,train,water
+underpass.wav,val,
+upanddownstairs.wav,val,
+upstairs.wav,test,
+urinal.wav,train,water
+urinating on a wall.wav,test,sink;water
+vague_sable.wav,val,water
+vending machine action.wav,test,
+vent_int_garage2.wav,train,door
+vicor-machine3.wav,test,
+vieux fou #1.wav,train,dog
+village bar.wav,val,door
+walking 2.wav,train,
+walking down hall MIT mike closer to feet.wav,train,
+walking in gravel 2.wav,test,
+walking in snow 2.wav,train,
+walking indoors footsteps tap tap tapping foley.wav,test,sink
+walking slowly on wooden floor 1.wav,train,
+walking trough wetlands.wav,train,phone
+walking up a wooded hill.wav,train,bird
+walking-gravel.wav,train,bird
+walking-wooden-bridge-fall-leafs-creek.wav,train,
+walking_on_snow_and_light_wind.wav,val,
+walking_through_forest_2007_04_15.wav,train,
+walkingondirtpath.wav,test,
+washcloth.wav,test,
+wastecollection.wav,train,dog
+water boiler.wav,train,water
+water dripping 2.wav,test,water
+water fountian-hollow sm med pitch.wav,test,sink;water
+water plops.wav,train,water
+water puddle.wav,train,water
+water slushing moderate speed.wav,val,water
+water splash and flounder about in a puddle.wav,train,sink;water
+water.wav,train,water
+water_boil_pour_stir-96.wav,test,
+water_flows_through_crack_in_rocks.wav,train,sink;water
+water_splash_10shots.wav,train,sink;water
+water_splashes_in_a_tube.wav,train,water
+water_stream_001.wav,val,water
+water_vipS.wav,train,sink
+waterpipesandworkers.wav,train,
+watertab.wav,val,water
+waves beach medium1 close.wav,train,water
+waves.wav,train,bird;water
+waves_1.wav,val,water
+wawawawawwawawawwaterrings.wav,train,
+weather_wind_strong_trees.wav,test,water
+weird rapidbeat.wav,train,
+west ham bubbles.wav,train,
+westend 3.wav,train,car
+wheaten field.wav,test,
+wind and birds in the delta of the River Po 2.wav,test,bird
+wind in the trees.wav,train,car
+wind on lanyards .wav,train,bell;car
+wind turbine blades.wav,train,water
+wind&amp;chimes.wav,train,bell
+wind-noise.wav,train,
+wind-phonelines.wav,train,water
+wind-sound-from-inside-car.wav,val,car
+wind-up toy.wav,train,airplane;water
+wind-up.wav,train,
+wind_in_long_reeds_24_96_mono.wav,train,
+windroar_constant_1m12s.wav,test,water
+windscreen wipers heavy rain.wav,val,
+windup_dino_slow.wav,test,
+windy marina.wav,train,boat
+windy porch morning B.wav,train,bell;bird;car
+windy rain.wav,val,
+windy_driving.wav,train,car
+winter wren wind leaves.wav,test,bird
+winterbeach.wav,train,water
+wiping_wet_paper.wav,train,
+wood desk Open and close.wav,train,
+wood1.wav,train,bell
+wood_saw_01.wav,train,
+wooden barndoor.wav,test,door
+wooden boat row water.wav,train,boat
+"woodpecker, wind and dogs.wav",train,bird;car;water
+worktoilet.wav,test,toilet;water
+writing_pencil_2.wav,train,
+writing_with_bold_marker (miroslawski.net).wav,train,
+ww big windchimes  fs  1 4 2011.wav,train,bell
+zipper.wav,train,

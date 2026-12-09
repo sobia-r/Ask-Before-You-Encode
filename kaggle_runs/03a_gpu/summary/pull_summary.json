@@ -1,0 +1,235 @@
+{
+  "config": {
+    "bench_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01a-build-questions/benchmark",
+    "feat_dir": "/kaggle/input/notebooks/<kaggle-user>/abyl-01c-cache-features/features",
+    "oracle_path": "/kaggle/input/notebooks/<kaggle-user>/abyl-02b-omni-oracle-gpu/oracle/oracle_rows.jsonl",
+    "out_dir": "/kaggle/working/pull",
+    "device": "cuda",
+    "limit_train": 0,
+    "val_limit": 500,
+    "lr": 0.0001,
+    "grad_accum": 8,
+    "warmup": 50,
+    "lora_r": 16,
+    "conf_blind": 0.7,
+    "max_minutes": 300,
+    "seed": 0,
+    "work_dir": "/tmp/abyl_work"
+  },
+  "training_labels": {
+    "photo @256": 1089,
+    "audio": 1574,
+    "answer directly": 1563,
+    "photo @64": 372,
+    "photo @16": 1402
+  },
+  "train_minutes": 189.2,
+  "log": [
+    {
+      "step": 25,
+      "loss": NaN,
+      "minutes": 5.7
+    },
+    {
+      "step": 50,
+      "loss": NaN,
+      "minutes": 11.5
+    },
+    {
+      "step": 75,
+      "loss": NaN,
+      "minutes": 17.1
+    },
+    {
+      "step": 100,
+      "loss": NaN,
+      "minutes": 23.0
+    },
+    {
+      "step": 125,
+      "loss": NaN,
+      "minutes": 28.7
+    },
+    {
+      "step": 150,
+      "loss": NaN,
+      "minutes": 34.5
+    },
+    {
+      "step": 175,
+      "loss": NaN,
+      "minutes": 40.6
+    },
+    {
+      "step": 200,
+      "loss": NaN,
+      "minutes": 46.5
+    },
+    {
+      "step": 225,
+      "loss": NaN,
+      "minutes": 52.3
+    },
+    {
+      "step": 250,
+      "loss": NaN,
+      "minutes": 57.7
+    },
+    {
+      "step": 275,
+      "loss": NaN,
+      "minutes": 63.9
+    },
+    {
+      "step": 300,
+      "loss": NaN,
+      "minutes": 69.6
+    },
+    {
+      "step": 325,
+      "loss": NaN,
+      "minutes": 75.5
+    },
+    {
+      "step": 350,
+      "loss": NaN,
+      "minutes": 81.3
+    },
+    {
+      "step": 375,
+      "loss": NaN,
+      "minutes": 87.1
+    },
+    {
+      "step": 400,
+      "loss": NaN,
+      "minutes": 93.0
+    },
+    {
+      "step": 425,
+      "loss": NaN,
+      "minutes": 98.4
+    },
+    {
+      "step": 450,
+      "loss": NaN,
+      "minutes": 104.0
+    },
+    {
+      "step": 475,
+      "loss": NaN,
+      "minutes": 110.2
+    },
+    {
+      "step": 500,
+      "loss": NaN,
+      "minutes": 115.3
+    },
+    {
+      "step": 525,
+      "loss": NaN,
+      "minutes": 120.4
+    },
+    {
+      "step": 550,
+      "loss": NaN,
+      "minutes": 126.0
+    },
+    {
+      "step": 575,
+      "loss": NaN,
+      "minutes": 131.3
+    },
+    {
+      "step": 600,
+      "loss": NaN,
+      "minutes": 136.4
+    },
+    {
+      "step": 625,
+      "loss": NaN,
+      "minutes": 141.9
+    },
+    {
+      "step": 650,
+      "loss": NaN,
+      "minutes": 147.0
+    },
+    {
+      "step": 675,
+      "loss": NaN,
+      "minutes": 152.4
+    },
+    {
+      "step": 700,
+      "loss": NaN,
+      "minutes": 157.7
+    },
+    {
+      "step": 725,
+      "loss": NaN,
+      "minutes": 163.0
+    },
+    {
+      "step": 750,
+      "loss": NaN,
+      "minutes": 168.9
+    }
+  ],
+  "val": {
+    "pull": {
+      "acc": 0.63,
+      "n": 500,
+      "by_type": {
+        "audio_segment": 0.74,
+        "global_count": 0.7059,
+        "image_ambiguous": 0.5,
+        "image_named": 0.5593,
+        "multihop": 0.2571,
+        "text_only": 0.8649
+      },
+      "asked_rate_by_type": {
+        "audio_segment": 0.88,
+        "global_count": 1.0,
+        "image_ambiguous": 0.764,
+        "image_named": 0.678,
+        "multihop": 0.429,
+        "text_only": 0.0
+      },
+      "needed_files_requested": 0.6854,
+      "heavy_runs_per_q": 0.73,
+      "heavy_runs_encode_all": 7.362,
+      "photo_tokens_per_q": 42.5,
+      "photo_tokens_encode_all": 628.2,
+      "sec_per_q": 1.497
+    },
+    "prompted": {
+      "acc": 0.39,
+      "n": 500,
+      "by_type": {
+        "audio_segment": 0.5,
+        "global_count": 0.3529,
+        "image_ambiguous": 0.1132,
+        "image_named": 0.2966,
+        "multihop": 0.1714,
+        "text_only": 0.8243
+      },
+      "asked_rate_by_type": {
+        "audio_segment": 0.367,
+        "global_count": 0.0,
+        "image_ambiguous": 0.368,
+        "image_named": 0.737,
+        "multihop": 0.286,
+        "text_only": 0.0
+      },
+      "needed_files_requested": 0.3756,
+      "heavy_runs_per_q": 0.652,
+      "heavy_runs_encode_all": 7.362,
+      "photo_tokens_per_q": 18.2,
+      "photo_tokens_encode_all": 628.2,
+      "sec_per_q": 0.944
+    }
+  },
+  "total_minutes": 190.8,
+  "peak_gpu_gb": 13.37
+}

@@ -1,0 +1,7 @@
+{
+  "split": "val",
+  "shard": 1,
+  "questions": 500,
+  "minutes": 45.0,
+  "peak_gpu_gb": 11.98
+}

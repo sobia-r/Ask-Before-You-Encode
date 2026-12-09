@@ -1,0 +1,22 @@
+{
+  "H1 cost flat": {
+    "verdict": "PASS",
+    "detail": "N=12 heavy runs ours 1.26 vs push 12.0 (-90%, need >=60%); context tokens overall 698 vs 3031 (-77%, need >=75%); push OOM 290 vs ours 0"
+  },
+  "H2 not worse than encode-all": {
+    "verdict": "PASS",
+    "detail": "ours - push = +8.0 [+6.5, +9.6] (need lower bound > -2.0), p_holm 1.2e-25"
+  },
+  "H3 less distracted (swap)": {
+    "verdict": "FAIL",
+    "detail": "flip rate ours 7.4% vs push 5.3% (need ours <= 2.6%)"
+  },
+  "H4 previews used": {
+    "verdict": "PASS",
+    "detail": "needed-file accuracy ours 69.9% vs no previews 35.6% (+34.3, need >= 15); answer acc ours 52.2 vs no previews 39.1"
+  },
+  "H5 ask-after-seeing beats one-shot": {
+    "verdict": "PASS",
+    "detail": "ours 51.0 vs one-shot 23.9 (+27.1, need >= +5), photo tokens 157.9 vs 113.8; p_holm 1.7e-43; single-request ablation 29.0; one-shot@256 23.1 at 215.6 tok"
+  }
+}

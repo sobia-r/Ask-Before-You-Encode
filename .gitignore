@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# job folders written by scripts/make_notebooks.py (they name your Kaggle account)
+kaggle/
+
+# tables and figures written by scripts/collect_test.sh
+manuscript/
+
+# media, features and weights are never committed
+media/
+*.jpg
+*.jpeg
+*.png
+*.wav
+*.flac
+*.npy
+*.pt
+*.safetensors
+*.bin
+
+# credentials and logs
+kaggle.json
+.env
+*.log

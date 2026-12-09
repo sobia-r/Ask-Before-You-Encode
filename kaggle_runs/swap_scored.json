@@ -1,0 +1,144 @@
+{
+  "test_mixed": {
+    "ours": {
+      "n": 1002,
+      "acc": 67.4,
+      "ci95": [
+        64.6,
+        70.3
+      ],
+      "heavy_runs": 1.07,
+      "photo_tokens": 138.6,
+      "needed_files_encoded": 90.9,
+      "ctx_tokens": 706,
+      "kv_mb": 24.8,
+      "oom": 0,
+      "errors": 0,
+      "sec_per_q": 2.32,
+      "by_type": {
+        "audio_segment": [
+          300,
+          70.7
+        ],
+        "global_count": [
+          47,
+          68.1
+        ],
+        "image_ambiguous": [
+          199,
+          57.8
+        ],
+        "image_named": [
+          261,
+          69.0
+        ],
+        "multihop": [
+          84,
+          48.8
+        ],
+        "text_only": [
+          111,
+          85.6
+        ]
+      },
+      "by_n_slots": {
+        "3": {
+          "n": 325,
+          "acc": 72.0,
+          "heavy_runs": 0.87,
+          "photo_tokens": 133.1
+        },
+        "6": {
+          "n": 314,
+          "acc": 69.1,
+          "heavy_runs": 1.05,
+          "photo_tokens": 142.3
+        },
+        "12": {
+          "n": 363,
+          "acc": 61.7,
+          "heavy_runs": 1.26,
+          "photo_tokens": 140.4
+        }
+      },
+      "swap_flip_rate": 7.4
+    },
+    "push": {
+      "n": 1002,
+      "acc": 60.8,
+      "ci95": [
+        57.7,
+        63.9
+      ],
+      "heavy_runs": 7.2,
+      "photo_tokens": 153.6,
+      "needed_files_encoded": 100.0,
+      "ctx_tokens": 3034,
+      "kv_mb": 106.7,
+      "oom": 73,
+      "errors": 0,
+      "sec_per_q": 5.87,
+      "by_type": {
+        "audio_segment": [
+          300,
+          64.3
+        ],
+        "global_count": [
+          47,
+          55.3
+        ],
+        "image_ambiguous": [
+          199,
+          54.8
+        ],
+        "image_named": [
+          261,
+          62.1
+        ],
+        "multihop": [
+          84,
+          34.5
+        ],
+        "text_only": [
+          111,
+          81.1
+        ]
+      },
+      "by_n_slots": {
+        "3": {
+          "n": 325,
+          "acc": 67.4,
+          "heavy_runs": 3.0,
+          "photo_tokens": 64.0
+        },
+        "6": {
+          "n": 314,
+          "acc": 67.8,
+          "heavy_runs": 6.0,
+          "photo_tokens": 128.0
+        },
+        "12": {
+          "n": 363,
+          "acc": 48.8,
+          "heavy_runs": 12.0,
+          "photo_tokens": 256.0
+        }
+      },
+      "swap_flip_rate": 5.3
+    },
+    "_vs_ours": {
+      "push": {
+        "n": 1002,
+        "ours_only": 143,
+        "other_only": 77,
+        "p": 1.0170551426610812e-05,
+        "diff": 6.6,
+        "diff_ci95": [
+          3.8,
+          9.5
+        ],
+        "p_holm": 1.0170551426610812e-05
+      }
+    }
+  }
+}

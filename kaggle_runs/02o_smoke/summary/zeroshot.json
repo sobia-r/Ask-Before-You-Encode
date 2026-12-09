@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "results": {
+    "blind": {
+      "acc": 0.6667,
+      "n": 3,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_named": 1.0
+      },
+      "mean_input_tokens": 61.3,
+      "sec_per_q": 17.64
+    },
+    "need_448": {
+      "acc": 0.6667,
+      "n": 3,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_named": 1.0
+      },
+      "mean_input_tokens": 572.0,
+      "sec_per_q": 251.003
+    },
+    "need_224": {
+      "acc": 0.6667,
+      "n": 3,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_named": 1.0
+      },
+      "mean_input_tokens": 508.0,
+      "sec_per_q": 217.846
+    },
+    "need_112": {
+      "acc": 0.6667,
+      "n": 3,
+      "by_type": {
+        "audio_segment": 0.5,
+        "image_named": 1.0
+      },
+      "mean_input_tokens": 492.0,
+      "sec_per_q": 217.35
+    }
+  },
+  "gain_photo": 0.0,
+  "gain_audio": 0.0,
+  "gate0_pass": false,
+  "peak_gpu_gb": null,
+  "minutes": 37.5
+}
